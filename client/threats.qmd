@@ -1,0 +1,78 @@
+---
+title: "Threat Profile"
+subtitle: "Sector threats and the modelled attack scenarios"
+---
+
+::: {.callout-important appearance="simple"}
+Simulated threat modelling for a simulated client. The techniques referenced are real
+MITRE ATT&CK identifiers; the engagement is not.
+:::
+
+## Top threats for this sector
+
+- Business email compromise targeting finance and HR with payment diversion
+- Ransomware deployed via compromised managed service provider remote access tooling
+- Credential harvesting through phishing aimed at workstation users
+- Lateral movement exploiting weak RDP configuration on `rds-svr-01`
+- Data exfiltration from `fs-svr-01` and `sql-svr-01` through compromised MSP access
+- Insider threat from privileged IT staff with unrestricted domain admin access
+
+Three of those six run through either a third party or an insider. Both of those categories
+sit in the missing-policy list.
+
+## TS-001: Supply chain compromise {#ts-001}
+
+**Managed Service Provider breach leading to ransomware**
+
+Threat actor: opportunistic ransomware affiliate leveraging compromised MSP credentials.
+Initial vector: a compromised MSP remote monitoring and management tool holding persistent
+access to client infrastructure.
+
+Likelihood: **High** · Detection difficulty: **Medium**
+
+| # | Step | Technique | Host |
+|---:|---|---|---|
+| 1 | RMM agent receives malicious payload from compromised MSP infrastructure | T1195.002 | `it-ws-01` |
+| 2 | Cobalt Strike beacon deployed via RMM with SYSTEM privileges | T1059.001 | `it-ws-01` |
+| 3 | Active Directory enumerated, cached credentials harvested | T1087.002 | `dc-svr-01` |
+| 4 | Lateral movement using harvested domain admin credentials | T1021.001 | `admin-ws-01` |
+| 5 | LSASS memory dumped for additional privileged credentials | T1003.001 | `admin-ws-01` |
+| 6 | Ransomware deployed to all domain-joined systems via Group Policy | T1484.001 | `dc-svr-01` |
+| 7 | File shares and databases encrypted, shadow copies deleted | T1486 | `fs-svr-01` |
+
+**Detection opportunities** exist at every step: anomalous outbound connections from the RMM
+agent, encoded PowerShell with suspicious parent-child process relationships, LDAP queries
+from a non-administrative workstation, out-of-hours RDP between workstations, LSASS access
+by non-system processes, unexpected Group Policy modification, and mass file modification
+with `vssadmin delete shadows`.
+
+**Impacted assets:** `it-ws-01`, `admin-ws-01`, `dc-svr-01`, `fs-svr-01`, `sql-svr-01`,
+`bak-svr-01`, `acct-ws-01`, `hr-ws-01`, `fin-ws-02`.
+
+**Potential impact:** complete operational shutdown for three to seven days, loss of access
+to all business-critical data, potential exfiltration of customer PII from `sql-svr-01`, and
+an estimated recovery cost of $150,000 to $300,000 including incident response and
+restoration.
+
+Set that against the stated 16-hour RTO. A three-to-seven day outage exceeds the recovery
+objective by roughly an order of magnitude, and step 7 deletes the shadow copies on the
+backup server. The gap between the documented objective and the modelled reality is the
+finding, and it is more persuasive than any individual vulnerability on the scan.
+
+## TS-002: Phishing {#ts-002}
+
+**Business email compromise against the finance department**
+
+Threat actor: a financially motivated BEC group targeting professional services firms.
+Initial vector: spear-phishing to the `fin-ws-02` user impersonating a senior partner.
+
+This scenario runs directly at the CFO's stated concern about wire fraud and invoice
+manipulation, and it is the one where the absent MFA mandate on non-email systems does the
+most damage.
+
+## Remaining scenarios
+
+The profile carries five scenarios in total. TS-003 through TS-005 are in the source client
+profile PDF and are not reproduced here yet.
+
+Full source: [Client Profile packet](../source-documents.qmd).

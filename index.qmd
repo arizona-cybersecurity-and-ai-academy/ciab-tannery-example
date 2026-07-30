@@ -1,0 +1,57 @@
+---
+title: "Clinic-in-a-Box: Tannery Group"
+subtitle: "An instructor walkthrough of a client engagement"
+toc: false
+---
+
+::: {.callout-important appearance="simple"}
+**Tannery Group is a simulated client.** Every person, address, IP, incident, and dollar
+figure in this site is fictional and exists for training. Nothing here describes a real
+organization.
+:::
+
+## The question this site is built around
+
+**What can I do with a client profile to teach students how to deal with clients from our
+cyber positioning?**
+
+The technical answer is the easy one. There are nine hosts, thirty-five findings, and eleven
+criticals, and any competent student can rank them.
+
+The harder and more useful answer is that this packet models the *people* as carefully as it
+models the network. Five stakeholders arrive with stated communication styles, concerns, and
+an explicit list of what each will push back on. That makes it a rehearsal space for the
+part of consulting that determines whether technical work changes anything.
+
+[Start with the teaching notes](teaching/client-handling.qmd){.btn .btn-primary}
+
+## What's here
+
+**[The client](client/profile.qmd)** — company profile, the five stakeholders, the IT
+environment, governance and policy posture, and the modelled threat scenarios.
+
+**[The assessment](assessment/scans.qmd)** — NMAP, Nessus, and OWASP ZAP results across nine
+hosts, read as a chain rather than a list.
+
+**[Teaching notes](teaching/client-handling.qmd)** — what to do with all of it, with
+exercises.
+
+**[Source documents](source-documents.qmd)** — the three original CiaB PDFs this site is
+built from.
+
+## Context
+
+Paul Wagner is demonstrating the instructor side of Clinic-in-a-Box during the CyberAI
+Educator Workshop at the CORE Center, UA Little Rock. Workshop attendees cannot get into the
+instructor system yet, so this site walks the same ground by hand: the client materials an
+instructor would see, and what an instructor can build from them.
+
+The client packet comes from the Academy's
+[supplemental client examples](https://github.com/arizona-cybersecurity-and-ai-academy/ciab-supplemental-client-examples)
+repository.
+
+## A note on audience
+
+Most of this site is instructor-facing. Some artifacts are safe to put in front of students,
+and the client pages are written so they can be. The teaching notes are not, since they give
+away where the exercises are meant to hurt.

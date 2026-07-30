@@ -1,0 +1,25 @@
+<!--
+  Replaces Quarto's "Other Formats" sidebar block, which consumed the right
+  margin on every page for a single link. format-links is off in _quarto.yml;
+  this puts the same link inline instead.
+
+  The href is derived from the current path rather than hardcoded per page,
+  because Quarto emits <basename>.pdf alongside <basename>.html and a shared
+  include cannot know which page it is on.
+-->
+<div class="pdf-offer">
+  <a id="pdf-offer-link" href="#" rel="alternate" type="application/pdf">
+    <i class="bi bi-file-earmark-pdf"></i> View this page as a PDF
+  </a>
+</div>
+<script>
+  (function () {
+    var a = document.getElementById('pdf-offer-link');
+    if (!a) return;
+    var p = window.location.pathname;
+    if (p === '' || p.charAt(p.length - 1) === '/') {
+      p = p + 'index.html';
+    }
+    a.setAttribute('href', p.replace(/\.html$/, '.pdf'));
+  })();
+</script>

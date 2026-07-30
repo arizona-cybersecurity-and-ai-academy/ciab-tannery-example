@@ -1,0 +1,67 @@
+name: Render and publish
+
+# Renders the Quarto site and publishes it to the gh-pages branch.
+#
+# Editing a .qmd through the GitHub web interface changes the source and leaves
+# the published site untouched unless something renders it. This makes the
+# published site a function of the source rather than of whoever last remembered
+# to render locally. Contributors do not need Quarto or LaTeX installed.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - '.gitignore'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          # PDF is a secondary output for every page, so the runner needs a
+          # LaTeX toolchain. Without this the HTML renders and every PDF link
+          # 404s, which fails silently rather than failing the build.
+          tinytex: true
+
+      - name: Render HTML and PDF
+        run: quarto render
+
+      - name: Confirm PDFs were produced
+        # A missing PDF does not fail quarto render, it just leaves a dead link
+        # on every page. Fail here instead so it surfaces in the run.
+        run: |
+          count=$(find docs -name '*.pdf' -not -path 'docs/assets/*' | wc -l)
+          echo "Rendered ${count} page PDFs"
+          if [ "$count" -lt 1 ]; then
+            echo "::error title=No PDFs::quarto render produced no page PDFs; the per-page PDF links will 404"
+            exit 1
+          fi
+
+      - name: Report unresolved editorial markers
+        run: |
+          count=$(grep -ro 'tktk' --include='*.html' docs/ | wc -l)
+          echo "::notice title=Editorial markers::${count} tktk markers still in the rendered site"
+
+      - name: Publish to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./docs
+          enable_jekyll: false
+          user_name: 'github-actions[bot]'
+          user_email: 'github-actions[bot]@users.noreply.github.com'
+          commit_message: 'Publish site from ${{ github.sha }}'

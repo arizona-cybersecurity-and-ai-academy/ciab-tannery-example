@@ -1,0 +1,70 @@
+---
+title: "IT Environment"
+subtitle: "What the scans found, and what runs on it"
+---
+
+::: {.callout-important appearance="simple"}
+Simulated infrastructure. The addresses below are private ranges and the public IP is in
+the `203.0.113.0/24` documentation block reserved by RFC 5737.
+:::
+
+## Shape of the estate
+
+Hybrid delivery: on-premises Windows infrastructure carrying the domain, files, and
+databases, with business operations sitting in SaaS. The profile records 308 network assets
+across 4 subnets, roughly 220 endpoints across three offices, and endpoint protection by
+SentinelOne Singularity.
+
+Nine hosts were reachable in the authorized scan. They are the ones documented here,
+because they are the ones with evidence attached.
+
+## Scanned hosts
+
+| Host | Address | Platform | Role |
+|---|---|---|---|
+| `fw-01` | 10.10.10.1 | Cisco ASA 9.18(2)5 | Network appliance |
+| `sw-core-01` | 10.10.10.2 | Cisco IOS 15.2(7)E3 | Network appliance |
+| `dc-svr-01` | 10.10.20.10 | Windows Server 2019 Datacenter | Domain controller |
+| `dc-svr-02` | 10.10.20.11 | Windows Server 2016 Standard | Domain controller |
+| `fs-svr-01` | 10.10.20.12 | Windows Server 2019 Standard | File server |
+| `app-svr-01` | 10.10.20.13 | Windows Server 2019 Datacenter | Application server |
+| `sql-svr-01` | 10.10.20.14 | Windows Server 2022 Standard | Database server |
+| `rds-svr-01` | 10.10.20.15 | Windows Server 2019 Datacenter | Remote desktop |
+| `bak-svr-01` | 10.10.20.16 | Debian 12.5 Bookworm | Backup server |
+
+Two subnets appear in the scan: `10.10.10.0/24` carrying network appliances and
+`10.10.20.0/24` carrying servers. The profile records four subnets in total, so two are not
+represented in the scan results. Establishing what is on them is assessment work, not a
+finding.
+
+## Workstations named in the threat scenarios
+
+The attack paths reference hosts that were not in the authorized scan scope: `it-ws-01`,
+`admin-ws-01`, `acct-ws-01`, `hr-ws-01`, and `fin-ws-02`. Workstations sitting outside scan
+coverage while appearing in every credible attack path is worth naming in the report. You
+cannot assess what you did not look at.
+
+## Business systems
+
+| System | Function |
+|---|---|
+| Deltek Vision ERP | Project accounting and resource management |
+| Microsoft 365 | Email, SharePoint, Teams |
+| Salesforce CRM | Pipeline and client relationship tracking |
+| ADP Workforce Now | Payroll and HR |
+| Box | Client deliverables and proposals |
+
+Client data lives in Box and SQL, employee PII lives in ADP, and the money moves through
+Deltek. Three different custodians, three different access models, and one Data
+Classification Standard that covers client data only.
+
+## Operational constraints worth carrying into the report
+
+Four IT staff support 193 employees across three offices. There is no mobile device
+management and no patch management automation, which means the patch posture visible in the
+scan results is a manual process being run by a team that also staffs the help desk.
+
+Consultants travel two to three days per week and hold local admin rights on their laptops.
+VPN is required by policy, with enforcement recorded as inconsistent, and the IT Manager
+reports that consultants complain the VPN is slow. A control people route around is not a
+control.

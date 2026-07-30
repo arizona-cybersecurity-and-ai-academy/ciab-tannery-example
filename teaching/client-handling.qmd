@@ -1,0 +1,127 @@
+---
+title: "Teaching Client Handling With This Profile"
+subtitle: "What the Tannery Group packet is actually good for"
+---
+
+::: {.callout-note appearance="simple"}
+Instructor-facing. This page is about the pedagogy, not the client.
+:::
+
+The obvious use of a client profile is technical: here are 35 findings, write them up. That
+exercise is worth running once, and students get most of it from any scan output.
+
+What makes this packet unusual is that the *people* are modelled as carefully as the
+network. Every stakeholder has a stated communication style, a set of concerns, and an
+explicit list of what they will push back on. That turns the profile into something a scan
+report can't be, which is a rehearsal space for the part of consulting that actually
+determines whether your work gets implemented.
+
+## Start with the shape of the room
+
+Before any student looks at a vulnerability, have them read the five stakeholders and answer
+one question: who has to say yes, and what do they understand?
+
+The answer here is uncomfortable and realistic. Two people hold final approval, Soren
+O'Brien and Yejide Castellanos, and their technical fluency is recorded as medium and low.
+The one person with high technical fluency, Lev Anand, has operational authority only, is
+defensive about his team's capability, and by his own profile struggles to translate
+technical risk into business language.
+
+So the finding does not travel from the assessor to the decision-maker on its own merits.
+It travels through a bottleneck. Students who write for Lev will not reach Soren. Students
+who write for Soren without Lev's buy-in will produce recommendations IT quietly declines to
+operate.
+
+**Exercise.** Give the same finding to three groups and have each write it for a different
+stakeholder. Then read all three aloud. The distance between them is the lesson.
+
+## Make them meet the pushback
+
+Every stakeholder entry ends with what that person will resist. This is the most valuable
+column in the packet and the one students skip.
+
+Take the most obvious technical recommendation in the environment: remove local admin
+rights from consultant laptops. It is correct. It also collides with Soren directly
+("restrictions on consultant laptop admin rights that could delay client software
+installations"), with Amara Halonen indirectly, and with Calliope Lefebvre on retention
+grounds.
+
+**Exercise.** Students draft a recommendation, then are handed the pushback list and must
+revise without abandoning the control. The good answers scope it, phase it, or trade it
+against something the stakeholder wants. The weak answers either capitulate or restate the
+original more loudly.
+
+## Teach them to find the lever already in the room
+
+Junior consultants argue from severity. Experienced ones find the thing the client already
+cares about and attach the recommendation to it.
+
+This profile has three levers sitting in plain sight.
+
+The **cyber insurance renewal quoted at a 35% increase** is an external party pricing this
+firm's risk in dollars. A student who connects a control to that quote has made a finance
+argument without needing the CFO to care about security.
+
+The **SOC 2 Type II fieldwork in October 2026** is a deadline that already exists. A finding
+mapped to a Trust Services Criterion arrives with urgency attached.
+
+The **2023 insider breach** cost $180,000 and a settlement with three clients, and it is why
+the CEO's first concern is client relationships. Insider threat and DLP controls are on the
+missing-policy list. That is not a coincidence to point out gently; it is the strongest
+argument in the engagement.
+
+**Exercise.** Ban severity language. Students must justify every recommendation using
+something the client has already said they care about.
+
+## Use the gap between stated and actual
+
+The firm states a 16-hour recovery time objective and an $8,500 hourly downtime cost. The
+top threat scenario models a three-to-seven day outage and deletes shadow copies on the
+backup server on the way through.
+
+The client set that objective themselves. Showing that their own commitment cannot be met is
+more persuasive than any CVSS score, because it does not require the client to accept your
+risk framework. It only requires them to accept their own.
+
+**Exercise.** Find every place in the packet where the client's stated position and the
+evidence disagree. There are several: the policy claims VPN is required and enforcement is
+recorded as inconsistent; MFA exists on email and nowhere else; the Data Classification
+Standard covers client data while the breach history includes employee and internal data.
+
+## Teach feasibility as a first-class constraint
+
+Lev Anand will push back on "assessments that create long remediation lists without
+providing implementation support" and "policies mandating controls IT doesn't have tools or
+staff to enforce." Four IT staff support 193 people, 220-plus endpoints, three offices, no
+MDM, and no patch automation.
+
+A student who delivers 35 findings ranked by severity has produced something this client
+cannot act on. That is not a partial success. It is a failed engagement that looks like a
+thorough one.
+
+**Exercise.** Cap the deliverable at five recommendations. Students must defend what they
+cut. The discipline of choosing is the skill.
+
+## Let them feel the conflict
+
+Amara Halonen's decision power is recorded as advisory, and that understates her: she has
+the CEO's ear through revenue. Calliope Lefebvre owns the offboarding process that failed in
+2023 and will resist the monitoring tools that would have caught it.
+
+There is no recommendation set that makes everyone in this room happy. Students used to
+technical problems with correct answers find this genuinely disorienting, which is the
+point.
+
+**Exercise.** Assign stakeholder roles and run the readout as a meeting. The assessor
+presents; the others object from their own profiles. Nobody is allowed to be persuaded by
+severity alone.
+
+## Where this connects back to the technical work
+
+None of the above replaces the assessment. It changes what the assessment is *for*. The scan
+reports, the policy set, and the threat scenarios are the evidence base. The client-handling
+work is what determines whether the evidence changes anything.
+
+That is the cyber positioning worth teaching: the technical finding is necessary and it is
+not sufficient, and students who learn only the first half will spend their careers being
+right and ignored.

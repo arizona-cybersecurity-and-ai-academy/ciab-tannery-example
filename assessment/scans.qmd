@@ -1,0 +1,100 @@
+---
+title: "Scan Reports"
+subtitle: "NMAP, Nessus, and OWASP ZAP against nine hosts"
+---
+
+::: {.callout-important appearance="simple"}
+Simulated scan output generated from the profile asset inventory for a training exercise.
+No real system was scanned.
+:::
+
+Engagement: internal authorized vulnerability assessment. Scan date 24 July 2026. Domain
+`tannerygroup.com`, nine hosts.
+
+## Nessus summary
+
+| Severity | Count |
+|---|---:|
+| Critical | 11 |
+| High | 1 |
+| Medium | 16 |
+| Low | 7 |
+| **Total** | **35** |
+
+Eleven criticals across nine hosts, and they are not eleven different problems. Two CVEs
+account for almost all of them.
+
+## The two that matter
+
+**MS17-010 (EternalBlue)**, CVSS 9.3, port 445. Present on `dc-svr-01`, `dc-svr-02`,
+`fs-svr-01`, `sql-svr-01`, and `rds-svr-01`. This is the WannaCry vulnerability, patched by
+Microsoft in March 2017. Its presence on a domain controller in 2026 says more about patch
+management than any single finding could.
+
+**CVE-2019-0708 (BlueKeep)**, CVSS 9.8, port 3389. Present on `dc-svr-01`, `dc-svr-02`,
+`fs-svr-01`, `app-svr-01`, `sql-svr-01`, and `rds-svr-01`. Unauthenticated remote code
+execution in Remote Desktop Services.
+
+Both are wormable, both are years old, and both sit on the domain controllers. Note also
+that RDP is reachable on six hosts with Network Level Authentication not required, which the
+NMAP output flags as susceptible to machine-in-the-middle.
+
+**Microsoft SQL Server `sa` account with a blank password** on `sql-svr-01`, CVSS 7.5, is
+the sole High and arguably the most alarming line in the whole report. It requires no
+exploit.
+
+## Findings by host
+
+| Host | Findings | Notable |
+|---|---:|---|
+| `fw-01` | 3 | SSH CBC ciphers, SSLv2/v3, TLS 1.0 |
+| `sw-core-01` | 3 | SSH CBC ciphers, SSLv2/v3, TLS 1.0 |
+| `dc-svr-01` | 5 | EternalBlue, BlueKeep, LDAP anonymous bind, SMB signing disabled |
+| `dc-svr-02` | 5 | EternalBlue, BlueKeep, LDAP anonymous bind, SMB signing disabled |
+| `fs-svr-01` | 4 | EternalBlue, BlueKeep, SMB signing disabled |
+| `app-svr-01` | 5 | BlueKeep, HTTP TRACE, SSLv2/v3, TLS 1.0 |
+| `sql-svr-01` | 5 | EternalBlue, BlueKeep, blank `sa` password |
+| `rds-svr-01` | 4 | EternalBlue, BlueKeep, SMB signing disabled |
+| `bak-svr-01` | 1 | SSH CBC ciphers |
+
+`bak-svr-01` carries one finding, which reads as good news until you check the threat model.
+Step 7 of TS-001 deletes shadow copies there, and the backup server being lightly exposed at
+the network layer says nothing about whether backups are isolated, tested, or recoverable.
+
+## NMAP observations
+
+Weak SSH algorithms are supported across the estate: `diffie-hellman-group14-sha1`,
+`3des-cbc`, and `aes128-cbc`. The HTTP TRACE method is enabled on `fw-01`, `sw-core-01`, and
+`app-svr-01`, and all three are missing `X-Frame-Options`, `Content-Security-Policy`, and
+`Strict-Transport-Security`.
+
+SMB message signing is disabled on every Windows host, and LDAP anonymous bind is available
+on both domain controllers, which together make directory enumeration and relay attacks
+straightforward.
+
+## OWASP ZAP web application scan
+
+Target `https://fw-01.tannerygroup.com`. Three high, six medium, three low, three
+informational.
+
+| Finding | Risk | Hosts |
+|---|---|---|
+| SQL injection on `q` parameter | High | `fw-01`, `sw-core-01`, `app-svr-01` |
+| Reflected cross-site scripting on `q` | Medium | `fw-01`, `sw-core-01`, `app-svr-01` |
+| Missing anti-clickjacking header | Medium | `fw-01`, `sw-core-01`, `app-svr-01` |
+| Cookie without Secure flag | Low | `fw-01`, `sw-core-01`, `app-svr-01` |
+| Server version disclosed in header | Informational | `fw-01`, `sw-core-01`, `app-svr-01` |
+
+The same five findings repeat identically across three hosts, which points at one shared
+application or template rather than three independent problems. Reporting it as fifteen
+findings inflates the count and obscures the fix.
+
+## Reading these together
+
+The technical picture is coherent and it is not a list. Unpatched wormable RCE on the domain
+controllers, RDP exposed without NLA on six hosts, SMB signing off everywhere, a blank `sa`
+password on the database server, and a backup server whose shadow copies are the last step
+of the top-ranked attack scenario.
+
+That chain matches TS-001 almost exactly. A student who presents 35 ranked findings has
+described the estate. A student who presents that chain has described what will happen.

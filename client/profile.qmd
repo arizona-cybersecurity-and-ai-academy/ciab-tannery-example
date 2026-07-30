@@ -1,0 +1,120 @@
+---
+title: "Company Profile"
+subtitle: "Tannery Group, Portland, Oregon"
+---
+
+::: {.callout-important appearance="simple"}
+Tannery Group is a **simulated client** built for cybersecurity training. Every name,
+address, IP, and incident below is fictional. Nothing here describes a real organization.
+:::
+
+## At a glance
+
+| | |
+|---|---|
+| Company | Tannery Group |
+| Industry | Professional services (management consulting) |
+| NAICS | 541990 |
+| Headquarters | Portland, Oregon |
+| Public domain | `tannerygroup.com` |
+| Public IP | `203.0.113.14` |
+| IT delivery model | Hybrid |
+| Annual revenue | $25M to $100M |
+| Employees | 193 |
+| Security framework | Partial |
+| Profile ID | `RUN_MRZEZUBF_2061E1` |
+| Difficulty | Intermediate |
+| Estimated engagement | 10 hours |
+
+Five stakeholders are available for interview. The environment holds 308 network assets
+across 4 subnets, and the profile carries 5 threat scenarios.
+
+## Business model
+
+Management consulting specializing in operational efficiency and change management for
+mid-market manufacturers and distributors across the Pacific Northwest. Engagements are
+project-based, running from three-month process audits to eighteen-month transformation
+programs. Eighty percent of revenue comes from repeat clients.
+
+Three regional offices: Portland (HQ), Seattle, and Boise. Consultants travel to client
+sites two to three days a week, which is the single fact that shapes most of this
+engagement. A workforce that is routinely off-network, on hotel and client wifi, carrying
+client data, changes what "perimeter" means here.
+
+### Growth trajectory
+
+Moderate growth. Thirty-one employees added in the past eighteen months through the
+acquisition of a smaller Boise-based firm. A Seattle office expansion is planned for 2026
+targeting fifteen additional consultants. Revenue is up 22% year over year, with profit
+margins compressed by integration costs.
+
+The acquisition matters for the assessment. Two IT estates were merged by a four-person IT
+department, and margin pressure is the reason budget conversations will be difficult.
+
+### Critical services
+
+- Client engagement delivery and project management
+- Consultant time tracking and billing
+- Proposal development and contract management
+- Client data analysis and reporting
+- Knowledge management and methodology library
+
+### Key system dependencies
+
+- **Deltek Vision ERP** for project accounting and resource management
+- **Microsoft 365** for email, SharePoint, and Teams
+- **Salesforce CRM** for pipeline and client relationship tracking
+- **ADP Workforce Now** for payroll and HR
+- **Box** cloud storage for client deliverables and proposals
+
+## Business continuity
+
+| | |
+|---|---|
+| Recovery point objective | 12 hours |
+| Recovery time objective | 16 hours |
+| Estimated downtime cost | $8,500 per hour |
+
+At $8,500 an hour, the stated 16-hour RTO carries roughly $136,000 of loss before anything
+is restored. Whether the backup posture can actually meet that objective is one of the
+questions this engagement should answer.
+
+## Department breakdown
+
+| Department | Headcount | % of total |
+|---|---:|---:|
+| IT | 4 | 2.1% |
+| Operations | 38 | 19.7% |
+| Administration | 27 | 14.0% |
+| Sales and Marketing | 19 | 9.8% |
+| Other | 105 | 54.4% |
+| **Total** | **193** | **100%** |
+
+Four IT staff for 193 employees, three offices, and 220-plus endpoints. That ratio is the
+constraint behind most of what the IT Manager will tell you.
+
+## Past security incidents
+
+**Phishing, 2024. Severity: medium.** A senior consultant clicked a credential harvesting
+link while at a client site on public wifi. An MFA prompt blocked unauthorized access, but
+the attacker held the password for forty minutes before IT forced a reset. No confirmed
+account compromise.
+
+**Data breach, 2023. Severity: high.** A departing principal consultant copied 847 client
+files to personal Dropbox two weeks before resigning. It was discovered during an exit
+interview laptop audit. Legal settlement with three affected clients, estimated $180,000
+total cost including forensics and notification.
+
+Both incidents are still live in the room. The 2023 breach is why the CEO cares about
+client relationships, and the 2024 phishing case is the reason MFA exists on email and
+nowhere else.
+
+## Known industry risks
+
+- Business email compromise targeting wire transfers and client invoicing
+- Ransomware exposure through consultant laptops with local admin rights
+- Phishing exploiting consultant travel schedules and urgent client requests
+- Insider threat from departing consultants taking client data to competitors
+- Unmanaged RDP access to office workstations from home networks
+- Client data commingling across projects in shared file repositories
+- Shadow IT proliferation as project teams adopt unapproved collaboration tools

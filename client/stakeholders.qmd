@@ -1,0 +1,155 @@
+---
+title: "Stakeholders"
+subtitle: "Five contacts available for interview"
+---
+
+::: {.callout-important appearance="simple"}
+Simulated people at a simulated client. None of these are real individuals.
+:::
+
+Five contacts are available for interview during the assessment. Read these for what each
+person will push back on, not only for what they want. The pushback column is where the
+engagement actually gets difficult, and it is the part students routinely skip.
+
+Note the shape of the room before reading any single entry. Two people hold final approval
+and neither is technical. The one person with high technical fluency has operational
+authority only. So every technical recommendation has to survive translation by someone who
+is overworked, defensive about it, and by his own account bad at that translation.
+
+---
+
+## Soren O'Brien {#soren-obrien}
+
+**Managing Partner and CEO** · Administration · `soren.obrien@tannerygroup.com`
+
+Technical fluency: **Medium** · Decision power: **Final approval**
+
+Direct and results-focused, prefers executive summaries with clear ROI. Responds quickly to
+client-facing risks but is skeptical of IT spending without a business case. Values
+consultant autonomy and resists controls that might slow project delivery.
+
+**Concerns**
+
+- Protecting client relationships and firm reputation after the 2023 breach settlement
+- Maintaining consultant productivity during travel and client site work
+- Balancing security investment against pressure to keep billing rates competitive
+- Ensuring the Seattle expansion doesn't introduce new compliance gaps
+
+**Pushback**
+
+- Restrictions on consultant laptop admin rights that could delay client software installs
+- MFA requirements that add friction to after-hours client emergency response
+- IT budget increases above 4% of revenue without demonstrated threat reduction
+
+---
+
+## Yejide Castellanos {#yejide-castellanos}
+
+**Chief Financial Officer** · Administration · `yejide.castellanos@tannerygroup.com`
+
+Technical fluency: **Low** · Decision power: **Final approval**
+
+Risk-averse and detail-oriented, requires written justification for anything over $5,000.
+Highly concerned with audit findings and regulatory compliance. Prefers scheduled meetings
+with agendas over ad-hoc conversation.
+
+**Concerns**
+
+- Wire fraud and invoice manipulation targeting client billing
+- PCI-DSS compliance costs and potential fines from the card processor
+- Cyber insurance renewal, quoted at a 35% premium increase for 2026
+- Financial impact of ransomware on accounts receivable and payroll
+
+**Pushback**
+
+- Security tool purchases without multi-year pricing commitments
+- Risk assessment engagements when "we already did one in 2022"
+- IT headcount additions while the finance team is understaffed
+
+The 35% insurance quote is the most useful number anyone in this engagement will hand you.
+It is an external party pricing this firm's risk, and it converts a security argument into
+a finance argument without you having to make the case yourself.
+
+---
+
+## Lev Anand {#lev-anand}
+
+**IT Manager** · IT · `lev.anand@tannerygroup.com`
+
+Technical fluency: **High** · Decision power: **Operational**
+
+Technical and solution-oriented but defensive when questioned about IT capability.
+Overwhelmed managing infrastructure plus help desk with three direct reports. Struggles to
+translate technical risk into business language.
+
+**Concerns**
+
+- Ransomware targeting the Deltek server through consultants clicking phishing links
+- Managing 220-plus endpoints across three offices with no MDM or patch automation
+- Consultant complaints about VPN performance damaging IT's credibility
+- Lack of budget and headcount to implement proper controls
+
+**Pushback**
+
+- Assessments that generate long remediation lists without implementation support
+- Recommendations requiring 24/7 monitoring when IT works business hours
+- Policies mandating controls IT has no tools or staff to enforce
+
+Treat his pushback as a design constraint rather than an obstacle. A recommendation his team
+cannot operate will not be operated, and the assessment will have achieved nothing.
+
+---
+
+## Calliope Lefebvre {#calliope-lefebvre}
+
+**Director of Human Resources** · Administration · `calliope.lefebvre@tannerygroup.com`
+
+Technical fluency: **Low** · Decision power: **Operational**
+
+People-focused and collaborative, prioritizes employee experience and retention. Concerned
+about security policy creating friction with consultant working styles. Prefers informal
+conversation over formal process.
+
+**Concerns**
+
+- Consultant turnover if controls make remote work too cumbersome
+- Protecting employee PII in ADP and personnel files
+- Offboarding for departing employees with client data access
+- Background check and insider threat risk for new hires
+
+**Pushback**
+
+- Mandatory training consultants view as check-the-box compliance
+- Strict access revocation timelines that ignore project transition periods
+- Monitoring or DLP tools employees perceive as surveillance
+
+She owns offboarding, which is the process that failed in 2023. That makes her both a
+source of the problem and the person best placed to fix it.
+
+---
+
+## Amara Halonen {#amara-halonen}
+
+**Principal Consultant and Practice Lead** · Other · `amara.halonen@tannerygroup.com`
+
+Technical fluency: **Medium** · Decision power: **Advisory**
+
+Pragmatic and client-focused, views internal process as a necessary evil. Highly protective
+of consultant autonomy and delivery timelines. Influential with the CEO through strong
+client relationships and revenue generation.
+
+**Concerns**
+
+- Client data security across multi-client project portfolios
+- Consultant access to files and systems while travelling or on client sites
+- Reputation damage if an engagement is disrupted by an incident
+- Knowledge loss when consultants leave with project documentation
+
+**Pushback**
+
+- File access restrictions preventing cross-project collaboration
+- VPN or network controls that slow large deliverable transfers
+- Policies written without input from the consultant community
+
+Her decision power reads as advisory and that understates her. She has the CEO's ear through
+revenue, so a recommendation she opposes is unlikely to survive whatever the org chart says.

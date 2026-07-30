@@ -1,0 +1,12 @@
+/.quarto/
+*.Rproj.user
+.Rhistory
+.DS_Store
+
+# internal working notes -- never push
+_internal/
+
+# rendered output: built in CI and published to gh-pages, not committed
+docs/
+
+**/*.quarto_ipynb

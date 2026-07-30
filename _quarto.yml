@@ -1,0 +1,86 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets/**
+    - .nojekyll
+
+website:
+  title: "Clinic-in-a-Box: Tannery Group"
+  description: "Instructor walkthrough of a CiaB client engagement, CyberAI Educator Workshop, UA Little Rock"
+  favicon: assets/favicon.png
+  # PROVISIONAL. Default GitHub Pages URL for this org and repo. Change it if the
+  # site is published anywhere else.
+  site-url: https://arizona-cybersecurity-and-ai-academy.github.io/ciab-tannery-example
+
+  open-graph:
+    locale: en_US
+    site-name: "CiaB Tannery Group Walkthrough"
+
+  navbar:
+    background: "#0C234B"
+    foreground: white
+    left:
+      - text: Overview
+        href: index.qmd
+      - text: "The Client"
+        menu:
+          - text: "Company Profile"
+            href: client/profile.qmd
+          - text: "Stakeholders"
+            href: client/stakeholders.qmd
+          - text: "IT Environment"
+            href: client/environment.qmd
+          - text: "Governance and Policy"
+            href: client/governance.qmd
+          - text: "Threat Profile"
+            href: client/threats.qmd
+      - text: "Assessment"
+        menu:
+          - text: "Scan Reports"
+            href: assessment/scans.qmd
+      - text: "Teaching Notes"
+        href: teaching/client-handling.qmd
+      - text: "Source Documents"
+        href: source-documents.qmd
+
+  page-footer:
+    background: "#0C234B"
+    foreground: white
+    center: |
+      Clinic-in-a-Box walkthrough · Tannery Group is a simulated client for training use only
+
+format:
+  html:
+    theme:
+      - cosmo
+      - ua-style.scss
+    toc: true
+    toc-depth: 3
+    anchor-sections: true
+    smooth-scroll: true
+    code-copy: true
+    # Quarto's "Other Formats" block reserves the right margin on every page to
+    # hold one link. Turned off; _includes/pdf-link.html puts the same link
+    # inline at the top of the page instead, and the margin goes back to content.
+    format-links: false
+    include-before-body: _includes/pdf-link.html
+  pdf:
+    documentclass: scrartcl
+    papersize: letter
+    geometry:
+      - margin=1in
+    colorlinks: true
+    # xcolor needs these defined before they can be named. Passing raw hex to
+    # linkcolor fails with "Undefined color".
+    linkcolor: uablue
+    urlcolor: uaazurite
+    include-in-header:
+      text: |
+        \usepackage{xcolor}
+        \definecolor{uablue}{HTML}{0C234B}
+        \definecolor{uaazurite}{HTML}{1E5288}
+    toc: true
+    toc-depth: 3
+    # PDF is the bonus format. If a page should stay HTML-only, set
+    # `format: html` in that page's own front matter.

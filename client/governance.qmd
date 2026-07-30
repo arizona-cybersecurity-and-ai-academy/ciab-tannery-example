@@ -1,0 +1,69 @@
+---
+title: "Governance and Policy"
+subtitle: "Five policies present, four absent"
+---
+
+::: {.callout-important appearance="simple"}
+Simulated governance posture for a simulated client.
+:::
+
+| | |
+|---|---|
+| Security framework | Partial |
+| Policy enforcement | Inconsistent |
+| Risk tolerance | Moderate |
+
+"Partial" and "inconsistent" together describe the common real-world case: documents exist,
+and the gap between what they say and what happens is where the risk sits. Read the five
+present policies for what they fail to cover, not for whether they exist.
+
+## Policies present
+
+**Acceptable Use Policy**, last updated 2021. Five years stale. It predates the Boise
+acquisition, the Seattle expansion, and both recorded security incidents.
+
+**Data Classification Standard**, client data only, no internal guidance. Client
+deliverables are classified. Employee PII in ADP, financial records, and the firm's own
+methodology library are not. The 2023 breach involved client files, so the standard covers
+exactly the thing that already went wrong and nothing else.
+
+**Incident Response Procedure**, IT-focused, no business stakeholder roles defined. There is
+no defined role for the CFO on a wire fraud call, for HR on an insider case, or for the
+practice lead when a client has to be told. The 2023 incident required legal settlement with
+three clients, which is not an IT activity.
+
+**Remote Access Policy**, VPN required but enforcement inconsistent. See the workforce
+description: consultants are off-network two to three days a week.
+
+**Password Policy**, 8 character minimum, no MFA mandate for non-email systems. MFA on email
+is why the 2024 phishing attempt failed. The absence of MFA anywhere else is why the same
+attack against Deltek, Salesforce, or RDP would not fail.
+
+## Policies absent
+
+- **Data Retention and Disposal Policy**
+- **Third-Party Vendor Risk Management Standard**
+- **Mobile Device Management Policy**
+- **Insider Threat Program or Data Loss Prevention controls**
+
+Line these up against the incident history and the omissions stop looking arbitrary. The
+firm's most expensive incident to date was an insider walking out with 847 client files, and
+insider threat and DLP is the fourth item on this list. The top-ranked threat scenario runs
+through a compromised managed service provider, and third-party vendor risk management is
+the second.
+
+## Regulatory timeline
+
+| Deadline | Item |
+|---|---|
+| June 2026 | Oregon Consumer Information Protection Act compliance review |
+| August 2026 | PCI-DSS SAQ-D annual submission for the client payment portal |
+| October 2026 | SOC 2 Type II audit fieldwork |
+
+Compliance focus areas: PCI-DSS where card payments apply, and state data-breach
+notification law.
+
+SOC 2 fieldwork in October is leverage. A finding that maps to a Trust Services Criterion is
+a finding with a deadline attached, and the CFO already has a 35% insurance increase to
+explain. Recommendations tied to that October date will land differently from recommendations
+tied to good practice.
