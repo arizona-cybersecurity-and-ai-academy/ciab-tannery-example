@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Security+ in 135 Days – Clinic-in-a-Box: Tannery Group</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../assets/favicon.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-7026594e91b1ea189141bf2aa51e3d90.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<meta property="og:title" content="Security+ in 135 Days – Clinic-in-a-Box: Tannery Group">
+<meta property="og:description" content="A 19-week, 3-hour-per-week plan taught through the Tannery Group engagement">
+<meta property="og:site_name" content="Clinic-in-a-Box: Tannery Group">
+<meta property="og:locale" content="en_US">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Clinic-in-a-Box: Tannery Group</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-the-client" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">The Client</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-the-client">    
+        <li>
+    <a class="dropdown-item" href="../client/profile.html">
+ <span class="dropdown-text">Company Profile</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../client/stakeholders.html">
+ <span class="dropdown-text">Stakeholders</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../client/environment.html">
+ <span class="dropdown-text">IT Environment</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../client/governance.html">
+ <span class="dropdown-text">Governance and Policy</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../client/threats.html">
+ <span class="dropdown-text">Threat Profile</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-assessment" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Assessment</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-assessment">    
+        <li>
+    <a class="dropdown-item" href="../assessment/scans.html">
+ <span class="dropdown-text">Scan Reports</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching-notes" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Teaching Notes</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-teaching-notes">    
+        <li>
+    <a class="dropdown-item" href="../teaching/client-handling.html">
+ <span class="dropdown-text">Teaching Client Handling</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../teaching/security-plus-135-days.html">
+ <span class="dropdown-text">Security+ in 135 Days</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../source-documents.html"> 
+<span class="menu-text">Source Documents</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-link" id="toc-the-link" class="nav-link active" data-scroll-target="#the-link">The link</a>
+  <ul class="collapse">
+  <li><a href="#domain-coverage" id="toc-domain-coverage" class="nav-link" data-scroll-target="#domain-coverage">Domain coverage</a></li>
+  </ul></li>
+  <li><a href="#session-shape" id="toc-session-shape" class="nav-link" data-scroll-target="#session-shape">Session shape</a></li>
+  <li><a href="#the-19-weeks" id="toc-the-19-weeks" class="nav-link" data-scroll-target="#the-19-weeks">The 19 weeks</a>
+  <ul class="collapse">
+  <li><a href="#weeks-12-general-security-concepts-domain-1" id="toc-weeks-12-general-security-concepts-domain-1" class="nav-link" data-scroll-target="#weeks-12-general-security-concepts-domain-1">Weeks 1–2: General Security Concepts (Domain 1)</a></li>
+  <li><a href="#weeks-36-threats-vulnerabilities-and-mitigations-domain-2" id="toc-weeks-36-threats-vulnerabilities-and-mitigations-domain-2" class="nav-link" data-scroll-target="#weeks-36-threats-vulnerabilities-and-mitigations-domain-2">Weeks 3–6: Threats, Vulnerabilities, and Mitigations (Domain 2)</a></li>
+  <li><a href="#weeks-79-security-architecture-domain-3" id="toc-weeks-79-security-architecture-domain-3" class="nav-link" data-scroll-target="#weeks-79-security-architecture-domain-3">Weeks 7–9: Security Architecture (Domain 3)</a></li>
+  <li><a href="#weeks-1014-security-operations-domain-4" id="toc-weeks-1014-security-operations-domain-4" class="nav-link" data-scroll-target="#weeks-1014-security-operations-domain-4">Weeks 10–14: Security Operations (Domain 4)</a></li>
+  <li><a href="#weeks-1516-program-management-and-oversight-domain-5" id="toc-weeks-1516-program-management-and-oversight-domain-5" class="nav-link" data-scroll-target="#weeks-1516-program-management-and-oversight-domain-5">Weeks 15–16: Program Management and Oversight (Domain 5)</a></li>
+  <li><a href="#weeks-1719-consolidation" id="toc-weeks-1719-consolidation" class="nav-link" data-scroll-target="#weeks-1719-consolidation">Weeks 17–19: Consolidation</a></li>
+  </ul></li>
+  <li><a href="#what-to-assess-along-the-way" id="toc-what-to-assess-along-the-way" class="nav-link" data-scroll-target="#what-to-assess-along-the-way">What to assess along the way</a></li>
+  <li><a href="#honest-constraints" id="toc-honest-constraints" class="nav-link" data-scroll-target="#honest-constraints">Honest constraints</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+<!--
+  Replaces Quarto's "Other Formats" sidebar block, which consumed the right
+  margin on every page for a single link. format-links is off in _quarto.yml;
+  this puts the same link inline instead.
+
+  The href is derived from the current path rather than hardcoded per page,
+  because Quarto emits <basename>.pdf alongside <basename>.html and a shared
+  include cannot know which page it is on.
+-->
+<div class="pdf-offer">
+  <a id="pdf-offer-link" href="#" rel="alternate" type="application/pdf">
+    <i class="bi bi-file-earmark-pdf"></i> View this page as a PDF
+  </a>
+</div>
+<script>
+  (function () {
+    var a = document.getElementById('pdf-offer-link');
+    if (!a) return;
+    var p = window.location.pathname;
+    if (p === '' || p.charAt(p.length - 1) === '/') {
+      p = p + 'index.html';
+    }
+    a.setAttribute('href', p.replace(/\.html$/, '.pdf'));
+  })();
+</script>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Security+ in 135 Days</h1>
+<p class="subtitle lead">A 19-week, 3-hour-per-week plan taught through the Tannery Group engagement</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-note">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>Instructor-facing. Built at Paul Wagner’s request during the CyberAI Educator Workshop, 30 July 2026.</p>
+</div>
+</div>
+</div>
+<p>135 days is <strong>19 weekly sessions at three hours, or 57 contact hours</strong>. Everything below is built against CompTIA Security+ SY0-701 objectives.</p>
+<section id="the-link" class="level2">
+<h2 class="anchored" data-anchor-id="the-link">The link</h2>
+<p><strong>Security+ is a scenario exam, and Tannery Group is a scenario.</strong></p>
+<p>SY0-701 is built on applied judgment. It asks what you would do at this organization given these constraints, and it uses performance-based questions that put a situation in front of you rather than a definition. Students who memorize a glossary do badly on it.</p>
+<p>The standard failure in a high school Security+ course is nineteen disconnected topic weeks. Week 4 is cryptography, week 11 is incident response, and nothing connects, so students arrive at the exam holding vocabulary rather than judgment.</p>
+<p>Tannery fixes that structurally. It is one client with 193 employees, four IT staff, nine scanned hosts, 35 findings, five stakeholders with named resistance, two real incidents in its history, and three compliance deadlines. Every SY0-701 domain has something concrete to grab in it, so the same organization can carry the entire course. Students meet the file server in week 3 and are still reasoning about it in week 16.</p>
+<p>That repetition is the mechanism. Exam questions describe an unfamiliar organization in four sentences, and a student who has spent nineteen weeks reasoning about one organization in depth reads those four sentences much faster.</p>
+<section id="domain-coverage" class="level3">
+<h3 class="anchored" data-anchor-id="domain-coverage">Domain coverage</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>SY0-701 domain</th>
+<th style="text-align: right;">Weight</th>
+<th>What Tannery supplies</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.0 General Security Concepts</td>
+<td style="text-align: right;">12%</td>
+<td>The five-policy set, control types across a real estate, the change management gap behind a 2021 AUP</td>
+</tr>
+<tr class="even">
+<td>2.0 Threats, Vulnerabilities, and Mitigations</td>
+<td style="text-align: right;">22%</td>
+<td>35 scan findings, EternalBlue and BlueKeep on domain controllers, a 2024 phishing incident, a 2023 insider breach</td>
+</tr>
+<tr class="odd">
+<td>3.0 Security Architecture</td>
+<td style="text-align: right;">18%</td>
+<td>Hybrid on-prem and SaaS, four subnets, RTO 16h and RPO 12h against a modelled 3-to-7 day outage</td>
+</tr>
+<tr class="even">
+<td>4.0 Security Operations</td>
+<td style="text-align: right;">28%</td>
+<td>NMAP, Nessus and ZAP output to interpret, an IR procedure with no business roles defined, no MDM and no patch automation</td>
+</tr>
+<tr class="odd">
+<td>5.0 Security Program Management and Oversight</td>
+<td style="text-align: right;">20%</td>
+<td>PCI-DSS, SOC 2 October fieldwork, Oregon state law, third-party risk, a 35% cyber insurance increase</td>
+</tr>
+</tbody>
+</table>
+<p>Domain 4 is the heaviest at 28% and it is also where Tannery is richest, which is convenient. The packet was built to be assessed.</p>
+</section>
+</section>
+<section id="session-shape" class="level2">
+<h2 class="anchored" data-anchor-id="session-shape">Session shape</h2>
+<p>Every week runs the same three-hour spine. Predictability is worth more than variety for a once-weekly class, because students spend the first ten minutes reloading context and a familiar structure shortens that.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Block</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0:00–0:20</td>
+<td>Retrieval warm-up</td>
+<td>Ten exam-style questions on <em>prior</em> weeks, not this one. Spaced recall is the single highest-yield thing you can do with 20 minutes.</td>
+</tr>
+<tr class="even">
+<td>0:20–1:10</td>
+<td>Direct instruction</td>
+<td>New objectives. Definitions, mechanisms, exam vocabulary.</td>
+</tr>
+<tr class="odd">
+<td>1:10–1:20</td>
+<td>Break</td>
+<td>Three hours is long for a teenager. Take it.</td>
+</tr>
+<tr class="even">
+<td>1:20–2:30</td>
+<td>Tannery lab</td>
+<td>Apply the week’s objectives to the client. This is the block that makes it stick.</td>
+</tr>
+<tr class="odd">
+<td>2:30–3:00</td>
+<td>PBQ practice and exit ticket</td>
+<td>Performance-based question format specifically, then one written judgment call.</td>
+</tr>
+</tbody>
+</table>
+<p>The Tannery lab is 70 minutes of every session and it is where the course differs from a test-prep bootcamp. Protect it when you run short on time.</p>
+</section>
+<section id="the-19-weeks" class="level2">
+<h2 class="anchored" data-anchor-id="the-19-weeks">The 19 weeks</h2>
+<p>Weeks 1 through 16 teach the objectives. Weeks 17 through 19 consolidate, and they double as buffer if a topic overruns or the cohort needs longer on a domain.</p>
+<section id="weeks-12-general-security-concepts-domain-1" class="level3">
+<h3 class="anchored" data-anchor-id="weeks-12-general-security-concepts-domain-1">Weeks 1–2: General Security Concepts (Domain 1)</h3>
+<p><strong>Week 1. Meet the client.</strong> CIA triad, AAA, control categories and types. Lab: read the company profile cold and produce a one-page picture of the business, not the network. Students who cannot say what Tannery <em>does</em> cannot secure it. Introduce the idea that 193 employees and four IT staff is itself a security fact.</p>
+<p><strong>Week 2. Governance and change.</strong> Security control types mapped to real documents. Zero trust, physical security, deception. Lab: the five policies against the four missing ones. Students identify which control type each policy represents and what is left uncovered. The 2021 AUP is your change management case study without needing a hypothetical.</p>
+</section>
+<section id="weeks-36-threats-vulnerabilities-and-mitigations-domain-2" class="level3">
+<h3 class="anchored" data-anchor-id="weeks-36-threats-vulnerabilities-and-mitigations-domain-2">Weeks 3–6: Threats, Vulnerabilities, and Mitigations (Domain 2)</h3>
+<p><strong>Week 3. Threat actors and motivations.</strong> Lab: TS-001 and TS-002 read as actor profiles. Who attacks a 193-person consulting firm, and why.</p>
+<p><strong>Week 4. Attack surfaces and vectors.</strong> Lab: consultants travel two to three days a week with local admin rights. Students enumerate the attack surface that creates, then check their list against the profile’s own known-industry-risks section.</p>
+<p><strong>Week 5. Vulnerabilities.</strong> Application, OS, hardware, cloud, supply chain. Lab: the Nessus output. Students sort 35 findings and discover that eleven criticals are mostly two CVEs. This is the week they learn that a finding count is not a risk measure.</p>
+<p><strong>Week 6. Mitigation techniques.</strong> Segmentation, hardening, patching, least privilege. Lab: students propose fixes for EternalBlue and BlueKeep and then meet the constraint that four IT staff must implement it across 220 endpoints with no automation.</p>
+</section>
+<section id="weeks-79-security-architecture-domain-3" class="level3">
+<h3 class="anchored" data-anchor-id="weeks-79-security-architecture-domain-3">Weeks 7–9: Security Architecture (Domain 3)</h3>
+<p><strong>Week 7. Architecture models.</strong> On-prem, cloud, hybrid, IaC, serverless. Lab: map Tannery’s hybrid estate. Deltek and SQL on-prem, Microsoft 365 and Salesforce and Box and ADP in SaaS. Where does the data actually live.</p>
+<p><strong>Week 8. Securing the enterprise.</strong> Firewalls, IDS/IPS, secure protocols, network appliances. Lab: <code>fw-01</code> and <code>sw-core-01</code> from the scan. Weak SSH algorithms, TRACE enabled, missing security headers. Students write the hardening spec.</p>
+<p><strong>Week 9. Data protection and resilience.</strong> Classification, encryption, backups, continuity. Lab: the strongest single exercise in the course. RPO 12 hours, RTO 16 hours, $8,500 an hour downtime cost, against TS-001 modelling a three-to-seven day outage that deletes shadow copies on <code>bak-svr-01</code>. Students calculate the gap between the client’s own commitment and the modelled reality.</p>
+</section>
+<section id="weeks-1014-security-operations-domain-4" class="level3">
+<h3 class="anchored" data-anchor-id="weeks-1014-security-operations-domain-4">Weeks 10–14: Security Operations (Domain 4)</h3>
+<p><strong>Week 10. Baselines and hardening.</strong> Mobile, workstation, server. Lab: no MDM, no patch automation, 220-plus endpoints across three offices. Students write a baseline that four people can actually maintain.</p>
+<p><strong>Week 11. Identity and access.</strong> Provisioning, MFA, password concepts, privileged access. Lab: an 8-character minimum with no MFA outside email. Students trace exactly why the 2024 phishing attempt failed and why the same attack on Deltek or RDP would not.</p>
+<p><strong>Week 12. Vulnerability management.</strong> Scanning, analysis, response, validation, reporting. Lab: build the full remediation plan from the scan reports, prioritized. Cap it at ten items.</p>
+<p><strong>Week 13. Monitoring and incident response.</strong> Alerting, SIEM, IR lifecycle, root cause. Lab: the IR procedure has no business stakeholder roles. Students run TS-001 against it and find where it fails. Assign the CFO, HR, and practice lead roles it never defined.</p>
+<p><strong>Week 14. Automation and investigation.</strong> Scripting, orchestration, log data sources. Lab: TS-001 lists a detection opportunity at all seven steps. Students match each to a log source Tannery would need and discover how many they do not have.</p>
+</section>
+<section id="weeks-1516-program-management-and-oversight-domain-5" class="level3">
+<h3 class="anchored" data-anchor-id="weeks-1516-program-management-and-oversight-domain-5">Weeks 15–16: Program Management and Oversight (Domain 5)</h3>
+<p><strong>Week 15. Risk and third-party management.</strong> Risk assessment, vendor assessment, agreements. Lab: TS-001 begins with a compromised managed service provider and the missing-policy list includes third-party vendor risk management. Students write the vendor standard that would have interrupted step 1.</p>
+<p><strong>Week 16. Compliance, audit, and awareness.</strong> Governance structures, compliance reporting, privacy, security awareness. Lab: PCI-DSS SAQ-D in August, SOC 2 Type II fieldwork in October, Oregon Consumer Information Protection Act. Students map findings to the deadline each one threatens.</p>
+</section>
+<section id="weeks-1719-consolidation" class="level3">
+<h3 class="anchored" data-anchor-id="weeks-1719-consolidation">Weeks 17–19: Consolidation</h3>
+<p><strong>Week 17. Full-length practice exam</strong> under timed conditions, followed by item analysis. Score the domains separately. The weakest domain gets week 18.</p>
+<p><strong>Week 18. Targeted remediation</strong> on whatever week 17 exposed, plus concentrated PBQ drill. PBQs are where unprepared candidates lose the exam, and they are the format Tannery has been rehearsing all along.</p>
+<p><strong>Week 19. Final review and exam logistics.</strong> Second practice exam, testing center or online proctoring walkthrough, ID requirements, and what happens if they fail. Tell them the retake policy before the exam, not after.</p>
+</section>
+</section>
+<section id="what-to-assess-along-the-way" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-assess-along-the-way">What to assess along the way</h2>
+<p>Do not wait for the practice exam in week 17 to find out where they are.</p>
+<p>The exit ticket at 2:30 each week is one judgment question, not one recall question. “Which Tannery finding would you fix first with a $10,000 budget, and what do you tell Yejide Castellanos to get it approved?” is worth more diagnostically than twenty multiple-choice items.</p>
+<p>Run the stakeholder roleplay from the <a href="../teaching/client-handling.html">client handling notes</a> at least twice, around weeks 6 and 12. Students who can defend a recommendation to a hostile CFO are students who understand the material.</p>
+</section>
+<section id="honest-constraints" class="level2">
+<h2 class="anchored" data-anchor-id="honest-constraints">Honest constraints</h2>
+<p><strong>Fifty-seven contact hours is tight for Security+ with no prior background.</strong> The commonly cited preparation figure assumes some IT foundation, and a typical high school cohort will not have Network+ or equivalent. If your students are starting from nothing, expect to either extend past 135 days or accept that some will sit the exam a second time.</p>
+<p><strong>Once weekly is the hardest possible cadence for retention.</strong> Six days between sessions is long enough to lose most of what was not consolidated. The 20-minute retrieval warm-up is not optional under this schedule, and between-session work should be short, frequent recall. Long reading will not survive the gap.</p>
+<p><strong>This plan assumes the Tannery packet is available to students.</strong> The client pages on this site are written to be student-safe. This page and the client handling notes are not.</p>
+<p><strong>Check the exam version before you buy vouchers.</strong> SY0-701 has been current since November 2023 and CompTIA works on roughly three-year cycles, with SY0-801 scheduled for 17 November 2026. Versions overlap for a period after a new one launches, so the practical question for any cohort is which version the voucher is issued against rather than which one is newest. Confirm it with CompTIA when you book, and do not teach to objectives that have not published yet.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/arizona-cybersecurity-and-ai-academy\.github\.io\/ciab-tannery-example");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Clinic-in-a-Box walkthrough · Tannery Group is a simulated client for training use only</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
