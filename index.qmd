@@ -33,8 +33,11 @@ environment, governance and policy posture, and the modelled threat scenarios.
 **[The assessment](assessment/scans.qmd)** — NMAP, Nessus, and OWASP ZAP results across nine
 hosts, read as a chain rather than a list.
 
-**[Teaching notes](teaching/client-handling.qmd)** — what to do with all of it, with
-exercises.
+**[Teaching client handling](teaching/client-handling.qmd)** — what to do with all of it,
+with exercises.
+
+**[Security+ in 135 days](teaching/security-plus-135-days.qmd)** — a 19-week, three-hour
+weekly plan that teaches the whole SY0-701 objective set through this one client.
 
 **[Source documents](source-documents.qmd)** — the three original CiaB PDFs this site is
 built from.

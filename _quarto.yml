@@ -40,7 +40,11 @@ website:
           - text: "Scan Reports"
             href: assessment/scans.qmd
       - text: "Teaching Notes"
-        href: teaching/client-handling.qmd
+        menu:
+          - text: "Teaching Client Handling"
+            href: teaching/client-handling.qmd
+          - text: "Security+ in 135 Days"
+            href: teaching/security-plus-135-days.qmd
       - text: "Source Documents"
         href: source-documents.qmd
 

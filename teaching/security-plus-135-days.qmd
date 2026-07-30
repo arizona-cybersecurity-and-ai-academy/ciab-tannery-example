@@ -1,0 +1,194 @@
+---
+title: "Security+ in 135 Days"
+subtitle: "A 19-week, 3-hour-per-week plan taught through the Tannery Group engagement"
+---
+
+::: {.callout-note appearance="simple"}
+Instructor-facing. Built at Paul Wagner's request during the CyberAI Educator Workshop,
+30 July 2026.
+:::
+
+135 days is **19 weekly sessions at three hours, or 57 contact hours**. Everything below is
+built against CompTIA Security+ SY0-701 objectives.
+
+## The link
+
+**Security+ is a scenario exam, and Tannery Group is a scenario.**
+
+SY0-701 is built on applied judgment. It asks what you would do at this organization given
+these constraints, and it uses performance-based questions that put a situation in front of
+you rather than a definition. Students who memorize a glossary do badly on it.
+
+The standard failure in a high school Security+ course is nineteen disconnected topic weeks.
+Week 4 is cryptography, week 11 is incident response, and nothing connects, so students
+arrive at the exam holding vocabulary rather than judgment.
+
+Tannery fixes that structurally. It is one client with 193 employees, four IT staff, nine
+scanned hosts, 35 findings, five stakeholders with named resistance, two real incidents in
+its history, and three compliance deadlines. Every SY0-701 domain has something concrete to
+grab in it, so the same organization can carry the entire course. Students meet the file
+server in week 3 and are still reasoning about it in week 16.
+
+That repetition is the mechanism. Exam questions describe an unfamiliar organization in four
+sentences, and a student who has spent nineteen weeks reasoning about one organization in
+depth reads those four sentences much faster.
+
+### Domain coverage
+
+| SY0-701 domain | Weight | What Tannery supplies |
+|---|---:|---|
+| 1.0 General Security Concepts | 12% | The five-policy set, control types across a real estate, the change management gap behind a 2021 AUP |
+| 2.0 Threats, Vulnerabilities, and Mitigations | 22% | 35 scan findings, EternalBlue and BlueKeep on domain controllers, a 2024 phishing incident, a 2023 insider breach |
+| 3.0 Security Architecture | 18% | Hybrid on-prem and SaaS, four subnets, RTO 16h and RPO 12h against a modelled 3-to-7 day outage |
+| 4.0 Security Operations | 28% | NMAP, Nessus and ZAP output to interpret, an IR procedure with no business roles defined, no MDM and no patch automation |
+| 5.0 Security Program Management and Oversight | 20% | PCI-DSS, SOC 2 October fieldwork, Oregon state law, third-party risk, a 35% cyber insurance increase |
+
+Domain 4 is the heaviest at 28% and it is also where Tannery is richest, which is
+convenient. The packet was built to be assessed.
+
+## Session shape
+
+Every week runs the same three-hour spine. Predictability is worth more than variety for a
+once-weekly class, because students spend the first ten minutes reloading context and a
+familiar structure shortens that.
+
+| Time | Block | Purpose |
+|---|---|---|
+| 0:00–0:20 | Retrieval warm-up | Ten exam-style questions on *prior* weeks, not this one. Spaced recall is the single highest-yield thing you can do with 20 minutes. |
+| 0:20–1:10 | Direct instruction | New objectives. Definitions, mechanisms, exam vocabulary. |
+| 1:10–1:20 | Break | Three hours is long for a teenager. Take it. |
+| 1:20–2:30 | Tannery lab | Apply the week's objectives to the client. This is the block that makes it stick. |
+| 2:30–3:00 | PBQ practice and exit ticket | Performance-based question format specifically, then one written judgment call. |
+
+The Tannery lab is 70 minutes of every session and it is where the course differs from a
+test-prep bootcamp. Protect it when you run short on time.
+
+## The 19 weeks
+
+Weeks 1 through 16 teach the objectives. Weeks 17 through 19 consolidate, and they double as
+buffer if a topic overruns or the cohort needs longer on a domain.
+
+### Weeks 1–2: General Security Concepts (Domain 1)
+
+**Week 1. Meet the client.** CIA triad, AAA, control categories and types. Lab: read the
+company profile cold and produce a one-page picture of the business, not the network.
+Students who cannot say what Tannery *does* cannot secure it. Introduce the idea that 193
+employees and four IT staff is itself a security fact.
+
+**Week 2. Governance and change.** Security control types mapped to real documents. Zero
+trust, physical security, deception. Lab: the five policies against the four missing ones.
+Students identify which control type each policy represents and what is left uncovered. The
+2021 AUP is your change management case study without needing a hypothetical.
+
+### Weeks 3–6: Threats, Vulnerabilities, and Mitigations (Domain 2)
+
+**Week 3. Threat actors and motivations.** Lab: TS-001 and TS-002 read as actor profiles.
+Who attacks a 193-person consulting firm, and why.
+
+**Week 4. Attack surfaces and vectors.** Lab: consultants travel two to three days a week
+with local admin rights. Students enumerate the attack surface that creates, then check
+their list against the profile's own known-industry-risks section.
+
+**Week 5. Vulnerabilities.** Application, OS, hardware, cloud, supply chain. Lab: the Nessus
+output. Students sort 35 findings and discover that eleven criticals are mostly two CVEs.
+This is the week they learn that a finding count is not a risk measure.
+
+**Week 6. Mitigation techniques.** Segmentation, hardening, patching, least privilege. Lab:
+students propose fixes for EternalBlue and BlueKeep and then meet the constraint that four
+IT staff must implement it across 220 endpoints with no automation.
+
+### Weeks 7–9: Security Architecture (Domain 3)
+
+**Week 7. Architecture models.** On-prem, cloud, hybrid, IaC, serverless. Lab: map Tannery's
+hybrid estate. Deltek and SQL on-prem, Microsoft 365 and Salesforce and Box and ADP in SaaS.
+Where does the data actually live.
+
+**Week 8. Securing the enterprise.** Firewalls, IDS/IPS, secure protocols, network appliances.
+Lab: `fw-01` and `sw-core-01` from the scan. Weak SSH algorithms, TRACE enabled, missing
+security headers. Students write the hardening spec.
+
+**Week 9. Data protection and resilience.** Classification, encryption, backups, continuity.
+Lab: the strongest single exercise in the course. RPO 12 hours, RTO 16 hours, $8,500 an hour
+downtime cost, against TS-001 modelling a three-to-seven day outage that deletes shadow
+copies on `bak-svr-01`. Students calculate the gap between the client's own commitment and
+the modelled reality.
+
+### Weeks 10–14: Security Operations (Domain 4)
+
+**Week 10. Baselines and hardening.** Mobile, workstation, server. Lab: no MDM, no patch
+automation, 220-plus endpoints across three offices. Students write a baseline that four
+people can actually maintain.
+
+**Week 11. Identity and access.** Provisioning, MFA, password concepts, privileged access.
+Lab: an 8-character minimum with no MFA outside email. Students trace exactly why the 2024
+phishing attempt failed and why the same attack on Deltek or RDP would not.
+
+**Week 12. Vulnerability management.** Scanning, analysis, response, validation, reporting.
+Lab: build the full remediation plan from the scan reports, prioritized. Cap it at ten items.
+
+**Week 13. Monitoring and incident response.** Alerting, SIEM, IR lifecycle, root cause. Lab:
+the IR procedure has no business stakeholder roles. Students run TS-001 against it and find
+where it fails. Assign the CFO, HR, and practice lead roles it never defined.
+
+**Week 14. Automation and investigation.** Scripting, orchestration, log data sources. Lab:
+TS-001 lists a detection opportunity at all seven steps. Students match each to a log source
+Tannery would need and discover how many they do not have.
+
+### Weeks 15–16: Program Management and Oversight (Domain 5)
+
+**Week 15. Risk and third-party management.** Risk assessment, vendor assessment, agreements.
+Lab: TS-001 begins with a compromised managed service provider and the missing-policy list
+includes third-party vendor risk management. Students write the vendor standard that would
+have interrupted step 1.
+
+**Week 16. Compliance, audit, and awareness.** Governance structures, compliance reporting,
+privacy, security awareness. Lab: PCI-DSS SAQ-D in August, SOC 2 Type II fieldwork in
+October, Oregon Consumer Information Protection Act. Students map findings to the deadline
+each one threatens.
+
+### Weeks 17–19: Consolidation
+
+**Week 17. Full-length practice exam** under timed conditions, followed by item analysis.
+Score the domains separately. The weakest domain gets week 18.
+
+**Week 18. Targeted remediation** on whatever week 17 exposed, plus concentrated PBQ drill.
+PBQs are where unprepared candidates lose the exam, and they are the format Tannery has been
+rehearsing all along.
+
+**Week 19. Final review and exam logistics.** Second practice exam, testing center or online
+proctoring walkthrough, ID requirements, and what happens if they fail. Tell them the retake policy before the exam, not after.
+
+## What to assess along the way
+
+Do not wait for the practice exam in week 17 to find out where they are.
+
+The exit ticket at 2:30 each week is one judgment question, not one recall question. "Which
+Tannery finding would you fix first with a $10,000 budget, and what do you tell Yejide
+Castellanos to get it approved?" is worth more diagnostically than twenty multiple-choice
+items.
+
+Run the stakeholder roleplay from the [client handling notes](client-handling.qmd) at least
+twice, around weeks 6 and 12. Students who can defend a recommendation to a hostile CFO are
+students who understand the material.
+
+## Honest constraints
+
+**Fifty-seven contact hours is tight for Security+ with no prior background.** The commonly
+cited preparation figure assumes some IT foundation, and a typical high school cohort will
+not have Network+ or equivalent. If your students are starting from nothing, expect to
+either extend past 135 days or accept that some will sit the exam a second time.
+
+**Once weekly is the hardest possible cadence for retention.** Six days between sessions is
+long enough to lose most of what was not consolidated. The 20-minute retrieval warm-up is
+not optional under this schedule, and between-session work should be short, frequent recall. Long reading will not survive
+the gap.
+
+**This plan assumes the Tannery packet is available to students.** The client pages on this
+site are written to be student-safe. This page and the client handling notes are not.
+
+**Check the exam version before you buy vouchers.** SY0-701 has been current since November
+2023 and CompTIA works on roughly three-year cycles, with SY0-801 scheduled for 17 November
+2026. Versions overlap for a period after a new one launches, so the practical question for
+any cohort is which version the voucher is issued against rather than which one is newest.
+Confirm it with CompTIA when you book, and do not teach to objectives that have not
+published yet.
