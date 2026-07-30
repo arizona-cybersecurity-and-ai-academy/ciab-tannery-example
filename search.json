@@ -1,0 +1,373 @@
+[
+  {
+    "objectID": "client/stakeholders.html",
+    "href": "client/stakeholders.html",
+    "title": "Stakeholders",
+    "section": "",
+    "text": "View this page as a PDF\nFive contacts are available for interview during the assessment. Read these for what each person will push back on, not only for what they want. The pushback column is where the engagement actually gets difficult, and it is the part students routinely skip.\nNote the shape of the room before reading any single entry. Two people hold final approval and neither is technical. The one person with high technical fluency has operational authority only. So every technical recommendation has to survive translation by someone who is overworked, defensive about it, and by his own account bad at that translation."
+  },
+  {
+    "objectID": "client/stakeholders.html#soren-obrien",
+    "href": "client/stakeholders.html#soren-obrien",
+    "title": "Stakeholders",
+    "section": "Soren O’Brien",
+    "text": "Soren O’Brien\nManaging Partner and CEO · Administration · soren.obrien@tannerygroup.com\nTechnical fluency: Medium · Decision power: Final approval\nDirect and results-focused, prefers executive summaries with clear ROI. Responds quickly to client-facing risks but is skeptical of IT spending without a business case. Values consultant autonomy and resists controls that might slow project delivery.\nConcerns\n\nProtecting client relationships and firm reputation after the 2023 breach settlement\nMaintaining consultant productivity during travel and client site work\nBalancing security investment against pressure to keep billing rates competitive\nEnsuring the Seattle expansion doesn’t introduce new compliance gaps\n\nPushback\n\nRestrictions on consultant laptop admin rights that could delay client software installs\nMFA requirements that add friction to after-hours client emergency response\nIT budget increases above 4% of revenue without demonstrated threat reduction"
+  },
+  {
+    "objectID": "client/stakeholders.html#yejide-castellanos",
+    "href": "client/stakeholders.html#yejide-castellanos",
+    "title": "Stakeholders",
+    "section": "Yejide Castellanos",
+    "text": "Yejide Castellanos\nChief Financial Officer · Administration · yejide.castellanos@tannerygroup.com\nTechnical fluency: Low · Decision power: Final approval\nRisk-averse and detail-oriented, requires written justification for anything over $5,000. Highly concerned with audit findings and regulatory compliance. Prefers scheduled meetings with agendas over ad-hoc conversation.\nConcerns\n\nWire fraud and invoice manipulation targeting client billing\nPCI-DSS compliance costs and potential fines from the card processor\nCyber insurance renewal, quoted at a 35% premium increase for 2026\nFinancial impact of ransomware on accounts receivable and payroll\n\nPushback\n\nSecurity tool purchases without multi-year pricing commitments\nRisk assessment engagements when “we already did one in 2022”\nIT headcount additions while the finance team is understaffed\n\nThe 35% insurance quote is the most useful number anyone in this engagement will hand you. It is an external party pricing this firm’s risk, and it converts a security argument into a finance argument without you having to make the case yourself."
+  },
+  {
+    "objectID": "client/stakeholders.html#lev-anand",
+    "href": "client/stakeholders.html#lev-anand",
+    "title": "Stakeholders",
+    "section": "Lev Anand",
+    "text": "Lev Anand\nIT Manager · IT · lev.anand@tannerygroup.com\nTechnical fluency: High · Decision power: Operational\nTechnical and solution-oriented but defensive when questioned about IT capability. Overwhelmed managing infrastructure plus help desk with three direct reports. Struggles to translate technical risk into business language.\nConcerns\n\nRansomware targeting the Deltek server through consultants clicking phishing links\nManaging 220-plus endpoints across three offices with no MDM or patch automation\nConsultant complaints about VPN performance damaging IT’s credibility\nLack of budget and headcount to implement proper controls\n\nPushback\n\nAssessments that generate long remediation lists without implementation support\nRecommendations requiring 24/7 monitoring when IT works business hours\nPolicies mandating controls IT has no tools or staff to enforce\n\nTreat his pushback as a design constraint rather than an obstacle. A recommendation his team cannot operate will not be operated, and the assessment will have achieved nothing."
+  },
+  {
+    "objectID": "client/stakeholders.html#calliope-lefebvre",
+    "href": "client/stakeholders.html#calliope-lefebvre",
+    "title": "Stakeholders",
+    "section": "Calliope Lefebvre",
+    "text": "Calliope Lefebvre\nDirector of Human Resources · Administration · calliope.lefebvre@tannerygroup.com\nTechnical fluency: Low · Decision power: Operational\nPeople-focused and collaborative, prioritizes employee experience and retention. Concerned about security policy creating friction with consultant working styles. Prefers informal conversation over formal process.\nConcerns\n\nConsultant turnover if controls make remote work too cumbersome\nProtecting employee PII in ADP and personnel files\nOffboarding for departing employees with client data access\nBackground check and insider threat risk for new hires\n\nPushback\n\nMandatory training consultants view as check-the-box compliance\nStrict access revocation timelines that ignore project transition periods\nMonitoring or DLP tools employees perceive as surveillance\n\nShe owns offboarding, which is the process that failed in 2023. That makes her both a source of the problem and the person best placed to fix it."
+  },
+  {
+    "objectID": "client/stakeholders.html#amara-halonen",
+    "href": "client/stakeholders.html#amara-halonen",
+    "title": "Stakeholders",
+    "section": "Amara Halonen",
+    "text": "Amara Halonen\nPrincipal Consultant and Practice Lead · Other · amara.halonen@tannerygroup.com\nTechnical fluency: Medium · Decision power: Advisory\nPragmatic and client-focused, views internal process as a necessary evil. Highly protective of consultant autonomy and delivery timelines. Influential with the CEO through strong client relationships and revenue generation.\nConcerns\n\nClient data security across multi-client project portfolios\nConsultant access to files and systems while travelling or on client sites\nReputation damage if an engagement is disrupted by an incident\nKnowledge loss when consultants leave with project documentation\n\nPushback\n\nFile access restrictions preventing cross-project collaboration\nVPN or network controls that slow large deliverable transfers\nPolicies written without input from the consultant community\n\nHer decision power reads as advisory and that understates her. She has the CEO’s ear through revenue, so a recommendation she opposes is unlikely to survive whatever the org chart says."
+  },
+  {
+    "objectID": "client/profile.html",
+    "href": "client/profile.html",
+    "title": "Company Profile",
+    "section": "",
+    "text": "View this page as a PDF"
+  },
+  {
+    "objectID": "client/profile.html#at-a-glance",
+    "href": "client/profile.html#at-a-glance",
+    "title": "Company Profile",
+    "section": "At a glance",
+    "text": "At a glance\n\n\n\nCompany\nTannery Group\n\n\nIndustry\nProfessional services (management consulting)\n\n\nNAICS\n541990\n\n\nHeadquarters\nPortland, Oregon\n\n\nPublic domain\ntannerygroup.com\n\n\nPublic IP\n203.0.113.14\n\n\nIT delivery model\nHybrid\n\n\nAnnual revenue\n$25M to $100M\n\n\nEmployees\n193\n\n\nSecurity framework\nPartial\n\n\nProfile ID\nRUN_MRZEZUBF_2061E1\n\n\nDifficulty\nIntermediate\n\n\nEstimated engagement\n10 hours\n\n\n\nFive stakeholders are available for interview. The environment holds 308 network assets across 4 subnets, and the profile carries 5 threat scenarios."
+  },
+  {
+    "objectID": "client/profile.html#business-model",
+    "href": "client/profile.html#business-model",
+    "title": "Company Profile",
+    "section": "Business model",
+    "text": "Business model\nManagement consulting specializing in operational efficiency and change management for mid-market manufacturers and distributors across the Pacific Northwest. Engagements are project-based, running from three-month process audits to eighteen-month transformation programs. Eighty percent of revenue comes from repeat clients.\nThree regional offices: Portland (HQ), Seattle, and Boise. Consultants travel to client sites two to three days a week, which is the single fact that shapes most of this engagement. A workforce that is routinely off-network, on hotel and client wifi, carrying client data, changes what “perimeter” means here.\n\nGrowth trajectory\nModerate growth. Thirty-one employees added in the past eighteen months through the acquisition of a smaller Boise-based firm. A Seattle office expansion is planned for 2026 targeting fifteen additional consultants. Revenue is up 22% year over year, with profit margins compressed by integration costs.\nThe acquisition matters for the assessment. Two IT estates were merged by a four-person IT department, and margin pressure is the reason budget conversations will be difficult.\n\n\nCritical services\n\nClient engagement delivery and project management\nConsultant time tracking and billing\nProposal development and contract management\nClient data analysis and reporting\nKnowledge management and methodology library\n\n\n\nKey system dependencies\n\nDeltek Vision ERP for project accounting and resource management\nMicrosoft 365 for email, SharePoint, and Teams\nSalesforce CRM for pipeline and client relationship tracking\nADP Workforce Now for payroll and HR\nBox cloud storage for client deliverables and proposals"
+  },
+  {
+    "objectID": "client/profile.html#business-continuity",
+    "href": "client/profile.html#business-continuity",
+    "title": "Company Profile",
+    "section": "Business continuity",
+    "text": "Business continuity\n\n\n\nRecovery point objective\n12 hours\n\n\nRecovery time objective\n16 hours\n\n\nEstimated downtime cost\n$8,500 per hour\n\n\n\nAt $8,500 an hour, the stated 16-hour RTO carries roughly $136,000 of loss before anything is restored. Whether the backup posture can actually meet that objective is one of the questions this engagement should answer."
+  },
+  {
+    "objectID": "client/profile.html#department-breakdown",
+    "href": "client/profile.html#department-breakdown",
+    "title": "Company Profile",
+    "section": "Department breakdown",
+    "text": "Department breakdown\n\n\n\nDepartment\nHeadcount\n% of total\n\n\n\n\nIT\n4\n2.1%\n\n\nOperations\n38\n19.7%\n\n\nAdministration\n27\n14.0%\n\n\nSales and Marketing\n19\n9.8%\n\n\nOther\n105\n54.4%\n\n\nTotal\n193\n100%\n\n\n\nFour IT staff for 193 employees, three offices, and 220-plus endpoints. That ratio is the constraint behind most of what the IT Manager will tell you."
+  },
+  {
+    "objectID": "client/profile.html#past-security-incidents",
+    "href": "client/profile.html#past-security-incidents",
+    "title": "Company Profile",
+    "section": "Past security incidents",
+    "text": "Past security incidents\nPhishing, 2024. Severity: medium. A senior consultant clicked a credential harvesting link while at a client site on public wifi. An MFA prompt blocked unauthorized access, but the attacker held the password for forty minutes before IT forced a reset. No confirmed account compromise.\nData breach, 2023. Severity: high. A departing principal consultant copied 847 client files to personal Dropbox two weeks before resigning. It was discovered during an exit interview laptop audit. Legal settlement with three affected clients, estimated $180,000 total cost including forensics and notification.\nBoth incidents are still live in the room. The 2023 breach is why the CEO cares about client relationships, and the 2024 phishing case is the reason MFA exists on email and nowhere else."
+  },
+  {
+    "objectID": "client/profile.html#known-industry-risks",
+    "href": "client/profile.html#known-industry-risks",
+    "title": "Company Profile",
+    "section": "Known industry risks",
+    "text": "Known industry risks\n\nBusiness email compromise targeting wire transfers and client invoicing\nRansomware exposure through consultant laptops with local admin rights\nPhishing exploiting consultant travel schedules and urgent client requests\nInsider threat from departing consultants taking client data to competitors\nUnmanaged RDP access to office workstations from home networks\nClient data commingling across projects in shared file repositories\nShadow IT proliferation as project teams adopt unapproved collaboration tools"
+  },
+  {
+    "objectID": "client/environment.html",
+    "href": "client/environment.html",
+    "title": "IT Environment",
+    "section": "",
+    "text": "View this page as a PDF"
+  },
+  {
+    "objectID": "client/environment.html#shape-of-the-estate",
+    "href": "client/environment.html#shape-of-the-estate",
+    "title": "IT Environment",
+    "section": "Shape of the estate",
+    "text": "Shape of the estate\nHybrid delivery: on-premises Windows infrastructure carrying the domain, files, and databases, with business operations sitting in SaaS. The profile records 308 network assets across 4 subnets, roughly 220 endpoints across three offices, and endpoint protection by SentinelOne Singularity.\nNine hosts were reachable in the authorized scan. They are the ones documented here, because they are the ones with evidence attached."
+  },
+  {
+    "objectID": "client/environment.html#scanned-hosts",
+    "href": "client/environment.html#scanned-hosts",
+    "title": "IT Environment",
+    "section": "Scanned hosts",
+    "text": "Scanned hosts\n\n\n\n\n\n\n\n\n\nHost\nAddress\nPlatform\nRole\n\n\n\n\nfw-01\n10.10.10.1\nCisco ASA 9.18(2)5\nNetwork appliance\n\n\nsw-core-01\n10.10.10.2\nCisco IOS 15.2(7)E3\nNetwork appliance\n\n\ndc-svr-01\n10.10.20.10\nWindows Server 2019 Datacenter\nDomain controller\n\n\ndc-svr-02\n10.10.20.11\nWindows Server 2016 Standard\nDomain controller\n\n\nfs-svr-01\n10.10.20.12\nWindows Server 2019 Standard\nFile server\n\n\napp-svr-01\n10.10.20.13\nWindows Server 2019 Datacenter\nApplication server\n\n\nsql-svr-01\n10.10.20.14\nWindows Server 2022 Standard\nDatabase server\n\n\nrds-svr-01\n10.10.20.15\nWindows Server 2019 Datacenter\nRemote desktop\n\n\nbak-svr-01\n10.10.20.16\nDebian 12.5 Bookworm\nBackup server\n\n\n\nTwo subnets appear in the scan: 10.10.10.0/24 carrying network appliances and 10.10.20.0/24 carrying servers. The profile records four subnets in total, so two are not represented in the scan results. Establishing what is on them is assessment work, not a finding."
+  },
+  {
+    "objectID": "client/environment.html#workstations-named-in-the-threat-scenarios",
+    "href": "client/environment.html#workstations-named-in-the-threat-scenarios",
+    "title": "IT Environment",
+    "section": "Workstations named in the threat scenarios",
+    "text": "Workstations named in the threat scenarios\nThe attack paths reference hosts that were not in the authorized scan scope: it-ws-01, admin-ws-01, acct-ws-01, hr-ws-01, and fin-ws-02. Workstations sitting outside scan coverage while appearing in every credible attack path is worth naming in the report. You cannot assess what you did not look at."
+  },
+  {
+    "objectID": "client/environment.html#business-systems",
+    "href": "client/environment.html#business-systems",
+    "title": "IT Environment",
+    "section": "Business systems",
+    "text": "Business systems\n\n\n\nSystem\nFunction\n\n\n\n\nDeltek Vision ERP\nProject accounting and resource management\n\n\nMicrosoft 365\nEmail, SharePoint, Teams\n\n\nSalesforce CRM\nPipeline and client relationship tracking\n\n\nADP Workforce Now\nPayroll and HR\n\n\nBox\nClient deliverables and proposals\n\n\n\nClient data lives in Box and SQL, employee PII lives in ADP, and the money moves through Deltek. Three different custodians, three different access models, and one Data Classification Standard that covers client data only."
+  },
+  {
+    "objectID": "client/environment.html#operational-constraints-worth-carrying-into-the-report",
+    "href": "client/environment.html#operational-constraints-worth-carrying-into-the-report",
+    "title": "IT Environment",
+    "section": "Operational constraints worth carrying into the report",
+    "text": "Operational constraints worth carrying into the report\nFour IT staff support 193 employees across three offices. There is no mobile device management and no patch management automation, which means the patch posture visible in the scan results is a manual process being run by a team that also staffs the help desk.\nConsultants travel two to three days per week and hold local admin rights on their laptops. VPN is required by policy, with enforcement recorded as inconsistent, and the IT Manager reports that consultants complain the VPN is slow. A control people route around is not a control."
+  },
+  {
+    "objectID": "source-documents.html",
+    "href": "source-documents.html",
+    "title": "Source Documents",
+    "section": "",
+    "text": "View this page as a PDF\nEverything on this site derives from three documents generated by Clinic-in-a-Box on 24 July 2026 for profile RUN_MRZEZUBF_2061E1. They are reproduced here unmodified so that anything summarized elsewhere can be checked against the original."
+  },
+  {
+    "objectID": "source-documents.html#client-profile-packet",
+    "href": "source-documents.html#client-profile-packet",
+    "title": "Source Documents",
+    "section": "Client Profile packet",
+    "text": "Client Profile packet\nClient Profile: Tannery Group — 64 pages.\nExecutive summary, business model, department breakdown, incident history, governance and compliance posture, the five stakeholder dossiers, the full IT environment inventory, and five modelled attack scenarios with MITRE ATT&CK mappings.\nNote that this site covers TS-001 and TS-002 in detail. TS-003 through TS-005 are in this PDF and have not been written up yet."
+  },
+  {
+    "objectID": "source-documents.html#scan-reports",
+    "href": "source-documents.html#scan-reports",
+    "title": "Source Documents",
+    "section": "Scan Reports",
+    "text": "Scan Reports\nTannery Group — Scan Reports — 43 pages.\nThree reports: an NMAP network scan of nine hosts, a Nessus vulnerability scan producing 35 findings, and an OWASP ZAP web application scan. Summarized on the Scan Reports page."
+  },
+  {
+    "objectID": "source-documents.html#security-policies",
+    "href": "source-documents.html#security-policies",
+    "title": "Source Documents",
+    "section": "Security Policies",
+    "text": "Security Policies\nTannery Group — Security Policies — 37 pages.\nThe five policies the client has in place, in full: Acceptable Use, Data Classification, Incident Response, Remote Access, and Password Policy. Each carries a deliberate weakness, which is discussed on the Governance and Policy page rather than here."
+  },
+  {
+    "objectID": "source-documents.html#provenance",
+    "href": "source-documents.html#provenance",
+    "title": "Source Documents",
+    "section": "Provenance",
+    "text": "Provenance\nThese are the unmodified generated artifacts. Where this site states a figure, that figure is in one of these three PDFs. Where this site draws a conclusion the PDFs do not state, it is written as a reading rather than as a fact from the packet."
+  },
+  {
+    "objectID": "teaching/client-handling.html",
+    "href": "teaching/client-handling.html",
+    "title": "Teaching Client Handling With This Profile",
+    "section": "",
+    "text": "View this page as a PDF\nThe obvious use of a client profile is technical: here are 35 findings, write them up. That exercise is worth running once, and students get most of it from any scan output.\nWhat makes this packet unusual is that the people are modelled as carefully as the network. Every stakeholder has a stated communication style, a set of concerns, and an explicit list of what they will push back on. That turns the profile into something a scan report can’t be, which is a rehearsal space for the part of consulting that actually determines whether your work gets implemented."
+  },
+  {
+    "objectID": "teaching/client-handling.html#start-with-the-shape-of-the-room",
+    "href": "teaching/client-handling.html#start-with-the-shape-of-the-room",
+    "title": "Teaching Client Handling With This Profile",
+    "section": "Start with the shape of the room",
+    "text": "Start with the shape of the room\nBefore any student looks at a vulnerability, have them read the five stakeholders and answer one question: who has to say yes, and what do they understand?\nThe answer here is uncomfortable and realistic. Two people hold final approval, Soren O’Brien and Yejide Castellanos, and their technical fluency is recorded as medium and low. The one person with high technical fluency, Lev Anand, has operational authority only, is defensive about his team’s capability, and by his own profile struggles to translate technical risk into business language.\nSo the finding does not travel from the assessor to the decision-maker on its own merits. It travels through a bottleneck. Students who write for Lev will not reach Soren. Students who write for Soren without Lev’s buy-in will produce recommendations IT quietly declines to operate.\nExercise. Give the same finding to three groups and have each write it for a different stakeholder. Then read all three aloud. The distance between them is the lesson."
+  },
+  {
+    "objectID": "teaching/client-handling.html#make-them-meet-the-pushback",
+    "href": "teaching/client-handling.html#make-them-meet-the-pushback",
+    "title": "Teaching Client Handling With This Profile",
+    "section": "Make them meet the pushback",
+    "text": "Make them meet the pushback\nEvery stakeholder entry ends with what that person will resist. This is the most valuable column in the packet and the one students skip.\nTake the most obvious technical recommendation in the environment: remove local admin rights from consultant laptops. It is correct. It also collides with Soren directly (“restrictions on consultant laptop admin rights that could delay client software installations”), with Amara Halonen indirectly, and with Calliope Lefebvre on retention grounds.\nExercise. Students draft a recommendation, then are handed the pushback list and must revise without abandoning the control. The good answers scope it, phase it, or trade it against something the stakeholder wants. The weak answers either capitulate or restate the original more loudly."
+  },
+  {
+    "objectID": "teaching/client-handling.html#teach-them-to-find-the-lever-already-in-the-room",
+    "href": "teaching/client-handling.html#teach-them-to-find-the-lever-already-in-the-room",
+    "title": "Teaching Client Handling With This Profile",
+    "section": "Teach them to find the lever already in the room",
+    "text": "Teach them to find the lever already in the room\nJunior consultants argue from severity. Experienced ones find the thing the client already cares about and attach the recommendation to it.\nThis profile has three levers sitting in plain sight.\nThe cyber insurance renewal quoted at a 35% increase is an external party pricing this firm’s risk in dollars. A student who connects a control to that quote has made a finance argument without needing the CFO to care about security.\nThe SOC 2 Type II fieldwork in October 2026 is a deadline that already exists. A finding mapped to a Trust Services Criterion arrives with urgency attached.\nThe 2023 insider breach cost $180,000 and a settlement with three clients, and it is why the CEO’s first concern is client relationships. Insider threat and DLP controls are on the missing-policy list. That is not a coincidence to point out gently; it is the strongest argument in the engagement.\nExercise. Ban severity language. Students must justify every recommendation using something the client has already said they care about."
+  },
+  {
+    "objectID": "teaching/client-handling.html#use-the-gap-between-stated-and-actual",
+    "href": "teaching/client-handling.html#use-the-gap-between-stated-and-actual",
+    "title": "Teaching Client Handling With This Profile",
+    "section": "Use the gap between stated and actual",
+    "text": "Use the gap between stated and actual\nThe firm states a 16-hour recovery time objective and an $8,500 hourly downtime cost. The top threat scenario models a three-to-seven day outage and deletes shadow copies on the backup server on the way through.\nThe client set that objective themselves. Showing that their own commitment cannot be met is more persuasive than any CVSS score, because it does not require the client to accept your risk framework. It only requires them to accept their own.\nExercise. Find every place in the packet where the client’s stated position and the evidence disagree. There are several: the policy claims VPN is required and enforcement is recorded as inconsistent; MFA exists on email and nowhere else; the Data Classification Standard covers client data while the breach history includes employee and internal data."
+  },
+  {
+    "objectID": "teaching/client-handling.html#teach-feasibility-as-a-first-class-constraint",
+    "href": "teaching/client-handling.html#teach-feasibility-as-a-first-class-constraint",
+    "title": "Teaching Client Handling With This Profile",
+    "section": "Teach feasibility as a first-class constraint",
+    "text": "Teach feasibility as a first-class constraint\nLev Anand will push back on “assessments that create long remediation lists without providing implementation support” and “policies mandating controls IT doesn’t have tools or staff to enforce.” Four IT staff support 193 people, 220-plus endpoints, three offices, no MDM, and no patch automation.\nA student who delivers 35 findings ranked by severity has produced something this client cannot act on. That is not a partial success. It is a failed engagement that looks like a thorough one.\nExercise. Cap the deliverable at five recommendations. Students must defend what they cut. The discipline of choosing is the skill."
+  },
+  {
+    "objectID": "teaching/client-handling.html#let-them-feel-the-conflict",
+    "href": "teaching/client-handling.html#let-them-feel-the-conflict",
+    "title": "Teaching Client Handling With This Profile",
+    "section": "Let them feel the conflict",
+    "text": "Let them feel the conflict\nAmara Halonen’s decision power is recorded as advisory, and that understates her: she has the CEO’s ear through revenue. Calliope Lefebvre owns the offboarding process that failed in 2023 and will resist the monitoring tools that would have caught it.\nThere is no recommendation set that makes everyone in this room happy. Students used to technical problems with correct answers find this genuinely disorienting, which is the point.\nExercise. Assign stakeholder roles and run the readout as a meeting. The assessor presents; the others object from their own profiles. Nobody is allowed to be persuaded by severity alone."
+  },
+  {
+    "objectID": "teaching/client-handling.html#where-this-connects-back-to-the-technical-work",
+    "href": "teaching/client-handling.html#where-this-connects-back-to-the-technical-work",
+    "title": "Teaching Client Handling With This Profile",
+    "section": "Where this connects back to the technical work",
+    "text": "Where this connects back to the technical work\nNone of the above replaces the assessment. It changes what the assessment is for. The scan reports, the policy set, and the threat scenarios are the evidence base. The client-handling work is what determines whether the evidence changes anything.\nThat is the cyber positioning worth teaching: the technical finding is necessary and it is not sufficient, and students who learn only the first half will spend their careers being right and ignored."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Clinic-in-a-Box: Tannery Group",
+    "section": "",
+    "text": "View this page as a PDF"
+  },
+  {
+    "objectID": "index.html#the-question-this-site-is-built-around",
+    "href": "index.html#the-question-this-site-is-built-around",
+    "title": "Clinic-in-a-Box: Tannery Group",
+    "section": "The question this site is built around",
+    "text": "The question this site is built around\nWhat can I do with a client profile to teach students how to deal with clients from our cyber positioning?\nThe technical answer is the easy one. There are nine hosts, thirty-five findings, and eleven criticals, and any competent student can rank them.\nThe harder and more useful answer is that this packet models the people as carefully as it models the network. Five stakeholders arrive with stated communication styles, concerns, and an explicit list of what each will push back on. That makes it a rehearsal space for the part of consulting that determines whether technical work changes anything.\nStart with the teaching notes"
+  },
+  {
+    "objectID": "index.html#whats-here",
+    "href": "index.html#whats-here",
+    "title": "Clinic-in-a-Box: Tannery Group",
+    "section": "What’s here",
+    "text": "What’s here\nThe client — company profile, the five stakeholders, the IT environment, governance and policy posture, and the modelled threat scenarios.\nThe assessment — NMAP, Nessus, and OWASP ZAP results across nine hosts, read as a chain rather than a list.\nTeaching notes — what to do with all of it, with exercises.\nSource documents — the three original CiaB PDFs this site is built from."
+  },
+  {
+    "objectID": "index.html#context",
+    "href": "index.html#context",
+    "title": "Clinic-in-a-Box: Tannery Group",
+    "section": "Context",
+    "text": "Context\nPaul Wagner is demonstrating the instructor side of Clinic-in-a-Box during the CyberAI Educator Workshop at the CORE Center, UA Little Rock. Workshop attendees cannot get into the instructor system yet, so this site walks the same ground by hand: the client materials an instructor would see, and what an instructor can build from them.\nThe client packet comes from the Academy’s supplemental client examples repository."
+  },
+  {
+    "objectID": "index.html#a-note-on-audience",
+    "href": "index.html#a-note-on-audience",
+    "title": "Clinic-in-a-Box: Tannery Group",
+    "section": "A note on audience",
+    "text": "A note on audience\nMost of this site is instructor-facing. Some artifacts are safe to put in front of students, and the client pages are written so they can be. The teaching notes are not, since they give away where the exercises are meant to hurt."
+  },
+  {
+    "objectID": "assessment/scans.html",
+    "href": "assessment/scans.html",
+    "title": "Scan Reports",
+    "section": "",
+    "text": "View this page as a PDF\nEngagement: internal authorized vulnerability assessment. Scan date 24 July 2026. Domain tannerygroup.com, nine hosts."
+  },
+  {
+    "objectID": "assessment/scans.html#nessus-summary",
+    "href": "assessment/scans.html#nessus-summary",
+    "title": "Scan Reports",
+    "section": "Nessus summary",
+    "text": "Nessus summary\n\n\n\nSeverity\nCount\n\n\n\n\nCritical\n11\n\n\nHigh\n1\n\n\nMedium\n16\n\n\nLow\n7\n\n\nTotal\n35\n\n\n\nEleven criticals across nine hosts, and they are not eleven different problems. Two CVEs account for almost all of them."
+  },
+  {
+    "objectID": "assessment/scans.html#the-two-that-matter",
+    "href": "assessment/scans.html#the-two-that-matter",
+    "title": "Scan Reports",
+    "section": "The two that matter",
+    "text": "The two that matter\nMS17-010 (EternalBlue), CVSS 9.3, port 445. Present on dc-svr-01, dc-svr-02, fs-svr-01, sql-svr-01, and rds-svr-01. This is the WannaCry vulnerability, patched by Microsoft in March 2017. Its presence on a domain controller in 2026 says more about patch management than any single finding could.\nCVE-2019-0708 (BlueKeep), CVSS 9.8, port 3389. Present on dc-svr-01, dc-svr-02, fs-svr-01, app-svr-01, sql-svr-01, and rds-svr-01. Unauthenticated remote code execution in Remote Desktop Services.\nBoth are wormable, both are years old, and both sit on the domain controllers. Note also that RDP is reachable on six hosts with Network Level Authentication not required, which the NMAP output flags as susceptible to machine-in-the-middle.\nMicrosoft SQL Server sa account with a blank password on sql-svr-01, CVSS 7.5, is the sole High and arguably the most alarming line in the whole report. It requires no exploit."
+  },
+  {
+    "objectID": "assessment/scans.html#findings-by-host",
+    "href": "assessment/scans.html#findings-by-host",
+    "title": "Scan Reports",
+    "section": "Findings by host",
+    "text": "Findings by host\n\n\n\n\n\n\n\n\nHost\nFindings\nNotable\n\n\n\n\nfw-01\n3\nSSH CBC ciphers, SSLv2/v3, TLS 1.0\n\n\nsw-core-01\n3\nSSH CBC ciphers, SSLv2/v3, TLS 1.0\n\n\ndc-svr-01\n5\nEternalBlue, BlueKeep, LDAP anonymous bind, SMB signing disabled\n\n\ndc-svr-02\n5\nEternalBlue, BlueKeep, LDAP anonymous bind, SMB signing disabled\n\n\nfs-svr-01\n4\nEternalBlue, BlueKeep, SMB signing disabled\n\n\napp-svr-01\n5\nBlueKeep, HTTP TRACE, SSLv2/v3, TLS 1.0\n\n\nsql-svr-01\n5\nEternalBlue, BlueKeep, blank sa password\n\n\nrds-svr-01\n4\nEternalBlue, BlueKeep, SMB signing disabled\n\n\nbak-svr-01\n1\nSSH CBC ciphers\n\n\n\nbak-svr-01 carries one finding, which reads as good news until you check the threat model. Step 7 of TS-001 deletes shadow copies there, and the backup server being lightly exposed at the network layer says nothing about whether backups are isolated, tested, or recoverable."
+  },
+  {
+    "objectID": "assessment/scans.html#nmap-observations",
+    "href": "assessment/scans.html#nmap-observations",
+    "title": "Scan Reports",
+    "section": "NMAP observations",
+    "text": "NMAP observations\nWeak SSH algorithms are supported across the estate: diffie-hellman-group14-sha1, 3des-cbc, and aes128-cbc. The HTTP TRACE method is enabled on fw-01, sw-core-01, and app-svr-01, and all three are missing X-Frame-Options, Content-Security-Policy, and Strict-Transport-Security.\nSMB message signing is disabled on every Windows host, and LDAP anonymous bind is available on both domain controllers, which together make directory enumeration and relay attacks straightforward."
+  },
+  {
+    "objectID": "assessment/scans.html#owasp-zap-web-application-scan",
+    "href": "assessment/scans.html#owasp-zap-web-application-scan",
+    "title": "Scan Reports",
+    "section": "OWASP ZAP web application scan",
+    "text": "OWASP ZAP web application scan\nTarget https://fw-01.tannerygroup.com. Three high, six medium, three low, three informational.\n\n\n\n\n\n\n\n\nFinding\nRisk\nHosts\n\n\n\n\nSQL injection on q parameter\nHigh\nfw-01, sw-core-01, app-svr-01\n\n\nReflected cross-site scripting on q\nMedium\nfw-01, sw-core-01, app-svr-01\n\n\nMissing anti-clickjacking header\nMedium\nfw-01, sw-core-01, app-svr-01\n\n\nCookie without Secure flag\nLow\nfw-01, sw-core-01, app-svr-01\n\n\nServer version disclosed in header\nInformational\nfw-01, sw-core-01, app-svr-01\n\n\n\nThe same five findings repeat identically across three hosts, which points at one shared application or template rather than three independent problems. Reporting it as fifteen findings inflates the count and obscures the fix."
+  },
+  {
+    "objectID": "assessment/scans.html#reading-these-together",
+    "href": "assessment/scans.html#reading-these-together",
+    "title": "Scan Reports",
+    "section": "Reading these together",
+    "text": "Reading these together\nThe technical picture is coherent and it is not a list. Unpatched wormable RCE on the domain controllers, RDP exposed without NLA on six hosts, SMB signing off everywhere, a blank sa password on the database server, and a backup server whose shadow copies are the last step of the top-ranked attack scenario.\nThat chain matches TS-001 almost exactly. A student who presents 35 ranked findings has described the estate. A student who presents that chain has described what will happen."
+  },
+  {
+    "objectID": "client/governance.html",
+    "href": "client/governance.html",
+    "title": "Governance and Policy",
+    "section": "",
+    "text": "View this page as a PDF\n“Partial” and “inconsistent” together describe the common real-world case: documents exist, and the gap between what they say and what happens is where the risk sits. Read the five present policies for what they fail to cover, not for whether they exist."
+  },
+  {
+    "objectID": "client/governance.html#policies-present",
+    "href": "client/governance.html#policies-present",
+    "title": "Governance and Policy",
+    "section": "Policies present",
+    "text": "Policies present\nAcceptable Use Policy, last updated 2021. Five years stale. It predates the Boise acquisition, the Seattle expansion, and both recorded security incidents.\nData Classification Standard, client data only, no internal guidance. Client deliverables are classified. Employee PII in ADP, financial records, and the firm’s own methodology library are not. The 2023 breach involved client files, so the standard covers exactly the thing that already went wrong and nothing else.\nIncident Response Procedure, IT-focused, no business stakeholder roles defined. There is no defined role for the CFO on a wire fraud call, for HR on an insider case, or for the practice lead when a client has to be told. The 2023 incident required legal settlement with three clients, which is not an IT activity.\nRemote Access Policy, VPN required but enforcement inconsistent. See the workforce description: consultants are off-network two to three days a week.\nPassword Policy, 8 character minimum, no MFA mandate for non-email systems. MFA on email is why the 2024 phishing attempt failed. The absence of MFA anywhere else is why the same attack against Deltek, Salesforce, or RDP would not fail."
+  },
+  {
+    "objectID": "client/governance.html#policies-absent",
+    "href": "client/governance.html#policies-absent",
+    "title": "Governance and Policy",
+    "section": "Policies absent",
+    "text": "Policies absent\n\nData Retention and Disposal Policy\nThird-Party Vendor Risk Management Standard\nMobile Device Management Policy\nInsider Threat Program or Data Loss Prevention controls\n\nLine these up against the incident history and the omissions stop looking arbitrary. The firm’s most expensive incident to date was an insider walking out with 847 client files, and insider threat and DLP is the fourth item on this list. The top-ranked threat scenario runs through a compromised managed service provider, and third-party vendor risk management is the second."
+  },
+  {
+    "objectID": "client/governance.html#regulatory-timeline",
+    "href": "client/governance.html#regulatory-timeline",
+    "title": "Governance and Policy",
+    "section": "Regulatory timeline",
+    "text": "Regulatory timeline\n\n\n\n\n\n\n\nDeadline\nItem\n\n\n\n\nJune 2026\nOregon Consumer Information Protection Act compliance review\n\n\nAugust 2026\nPCI-DSS SAQ-D annual submission for the client payment portal\n\n\nOctober 2026\nSOC 2 Type II audit fieldwork\n\n\n\nCompliance focus areas: PCI-DSS where card payments apply, and state data-breach notification law.\nSOC 2 fieldwork in October is leverage. A finding that maps to a Trust Services Criterion is a finding with a deadline attached, and the CFO already has a 35% insurance increase to explain. Recommendations tied to that October date will land differently from recommendations tied to good practice."
+  },
+  {
+    "objectID": "client/threats.html",
+    "href": "client/threats.html",
+    "title": "Threat Profile",
+    "section": "",
+    "text": "View this page as a PDF"
+  },
+  {
+    "objectID": "client/threats.html#top-threats-for-this-sector",
+    "href": "client/threats.html#top-threats-for-this-sector",
+    "title": "Threat Profile",
+    "section": "Top threats for this sector",
+    "text": "Top threats for this sector\n\nBusiness email compromise targeting finance and HR with payment diversion\nRansomware deployed via compromised managed service provider remote access tooling\nCredential harvesting through phishing aimed at workstation users\nLateral movement exploiting weak RDP configuration on rds-svr-01\nData exfiltration from fs-svr-01 and sql-svr-01 through compromised MSP access\nInsider threat from privileged IT staff with unrestricted domain admin access\n\nThree of those six run through either a third party or an insider. Both of those categories sit in the missing-policy list."
+  },
+  {
+    "objectID": "client/threats.html#ts-001",
+    "href": "client/threats.html#ts-001",
+    "title": "Threat Profile",
+    "section": "TS-001: Supply chain compromise",
+    "text": "TS-001: Supply chain compromise\nManaged Service Provider breach leading to ransomware\nThreat actor: opportunistic ransomware affiliate leveraging compromised MSP credentials. Initial vector: a compromised MSP remote monitoring and management tool holding persistent access to client infrastructure.\nLikelihood: High · Detection difficulty: Medium\n\n\n\n\n\n\n\n\n\n#\nStep\nTechnique\nHost\n\n\n\n\n1\nRMM agent receives malicious payload from compromised MSP infrastructure\nT1195.002\nit-ws-01\n\n\n2\nCobalt Strike beacon deployed via RMM with SYSTEM privileges\nT1059.001\nit-ws-01\n\n\n3\nActive Directory enumerated, cached credentials harvested\nT1087.002\ndc-svr-01\n\n\n4\nLateral movement using harvested domain admin credentials\nT1021.001\nadmin-ws-01\n\n\n5\nLSASS memory dumped for additional privileged credentials\nT1003.001\nadmin-ws-01\n\n\n6\nRansomware deployed to all domain-joined systems via Group Policy\nT1484.001\ndc-svr-01\n\n\n7\nFile shares and databases encrypted, shadow copies deleted\nT1486\nfs-svr-01\n\n\n\nDetection opportunities exist at every step: anomalous outbound connections from the RMM agent, encoded PowerShell with suspicious parent-child process relationships, LDAP queries from a non-administrative workstation, out-of-hours RDP between workstations, LSASS access by non-system processes, unexpected Group Policy modification, and mass file modification with vssadmin delete shadows.\nImpacted assets: it-ws-01, admin-ws-01, dc-svr-01, fs-svr-01, sql-svr-01, bak-svr-01, acct-ws-01, hr-ws-01, fin-ws-02.\nPotential impact: complete operational shutdown for three to seven days, loss of access to all business-critical data, potential exfiltration of customer PII from sql-svr-01, and an estimated recovery cost of $150,000 to $300,000 including incident response and restoration.\nSet that against the stated 16-hour RTO. A three-to-seven day outage exceeds the recovery objective by roughly an order of magnitude, and step 7 deletes the shadow copies on the backup server. The gap between the documented objective and the modelled reality is the finding, and it is more persuasive than any individual vulnerability on the scan."
+  },
+  {
+    "objectID": "client/threats.html#ts-002",
+    "href": "client/threats.html#ts-002",
+    "title": "Threat Profile",
+    "section": "TS-002: Phishing",
+    "text": "TS-002: Phishing\nBusiness email compromise against the finance department\nThreat actor: a financially motivated BEC group targeting professional services firms. Initial vector: spear-phishing to the fin-ws-02 user impersonating a senior partner.\nThis scenario runs directly at the CFO’s stated concern about wire fraud and invoice manipulation, and it is the one where the absent MFA mandate on non-email systems does the most damage."
+  },
+  {
+    "objectID": "client/threats.html#remaining-scenarios",
+    "href": "client/threats.html#remaining-scenarios",
+    "title": "Threat Profile",
+    "section": "Remaining scenarios",
+    "text": "Remaining scenarios\nThe profile carries five scenarios in total. TS-003 through TS-005 are in the source client profile PDF and are not reproduced here yet.\nFull source: Client Profile packet."
+  }
+]
